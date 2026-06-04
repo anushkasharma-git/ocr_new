@@ -1,0 +1,112 @@
+
+--- Running OCR on diagnostics/pdf1_page-1.png ---
+Total detected regions: 346
+  0: Bbox=[[np.int32(191), np.int32(75)], [np.int32(476), np.int32(75)], [np.int32(476), np.int32(132)], [np.int32(191), np.int32(132)]], Text='LOG BOOK', Conf=0.7352
+  1: Bbox=[[np.int32(1009), np.int32(101)], [np.int32(1078), np.int32(101)], [np.int32(1078), np.int32(137)], [np.int32(1009), np.int32(137)]], Text='Date', Conf=1.0000
+  2: Bbox=[[np.int32(1090), np.int32(110)], [np.int32(1124), np.int32(110)], [np.int32(1124), np.int32(134)], [np.int32(1090), np.int32(134)]], Text='0i', Conf=0.6899
+  3: Bbox=[[np.int32(1158), np.int32(110)], [np.int32(1198), np.int32(110)], [np.int32(1198), np.int32(140)], [np.int32(1158), np.int32(140)]], Text='ol', Conf=0.6467
+  4: Bbox=[[np.int32(1220), np.int32(110)], [np.int32(1290), np.int32(110)], [np.int32(1290), np.int32(138)], [np.int32(1220), np.int32(138)]], Text='2026', Conf=0.8640
+  5: Bbox=[[np.int32(742), np.int32(150)], [np.int32(840), np.int32(150)], [np.int32(840), np.int32(180)], [np.int32(742), np.int32(180)]], Text='Hot Fill', Conf=0.9974
+  6: Bbox=[[np.int32(146), np.int32(164)], [np.int32(274), np.int32(164)], [np.int32(274), np.int32(196)], [np.int32(146), np.int32(196)]], Text='Warm Fill', Conf=0.9998
+  7: Bbox=[[np.int32(720), np.int32(190)], [np.int32(768), np.int32(190)], [np.int32(768), np.int32(218)], [np.int32(720), np.int32(218)]], Text='C-1', Conf=0.9980
+  8: Bbox=[[np.int32(1248), np.int32(190)], [np.int32(1292), np.int32(190)], [np.int32(1292), np.int32(220)], [np.int32(1248), np.int32(220)]], Text='HF', Conf=0.9994
+  9: Bbox=[[np.int32(1000), np.int32(194)], [np.int32(1128), np.int32(194)], [np.int32(1128), np.int32(224)], [np.int32(1000), np.int32(224)]], Text='C-2 Initial', Conf=0.9770
+  10: Bbox=[[np.float64(1234.9563638994289), np.float64(218.13854642788692)], [np.float64(1311.8518560788568), np.float64(228.9214802979201)], [np.float64(1306.0436361005711), np.float64(262.8614535721131)], [np.float64(1229.1481439211432), np.float64(252.0785197020799)]], Text='Templ', Conf=0.7650
+  11: Bbox=[[np.int32(80), np.int32(224)], [np.int32(148), np.int32(224)], [np.int32(148), np.int32(254)], [np.int32(80), np.int32(254)]], Text='WBL', Conf=1.0000
+  12: Bbox=[[np.int32(176), np.int32(224)], [np.int32(244), np.int32(224)], [np.int32(244), np.int32(256)], [np.int32(176), np.int32(256)]], Text='Total', Conf=1.0000
+  13: Bbox=[[np.int32(680), np.int32(227)], [np.int32(892), np.int32(227)], [np.int32(892), np.int32(280)], [np.int32(680), np.int32(280)]], Text='WL M/WL + BL', Conf=0.7240
+  14: Bbox=[[np.int32(610), np.int32(228)], [np.int32(658), np.int32(228)], [np.int32(658), np.int32(260)], [np.int32(610), np.int32(260)]], Text='WL', Conf=0.9991
+  15: Bbox=[[np.int32(922), np.int32(232)], [np.int32(968), np.int32(232)], [np.int32(968), np.int32(262)], [np.int32(922), np.int32(262)]], Text='WL', Conf=0.9996
+  16: Bbox=[[np.int32(1140), np.int32(234)], [np.int32(1208), np.int32(234)], [np.int32(1208), np.int32(266)], [np.int32(1140), np.int32(266)]], Text='Total', Conf=1.0000
+  17: Bbox=[[np.int32(261), np.int32(235)], [np.int32(430), np.int32(235)], [np.int32(430), np.int32(277)], [np.int32(261), np.int32(277)]], Text='Temp |From', Conf=0.9977
+  18: Bbox=[[np.int32(456), np.int32(242)], [np.int32(492), np.int32(242)], [np.int32(492), np.int32(274)], [np.int32(456), np.int32(274)]], Text='To', Conf=0.9999
+  19: Bbox=[[np.int32(528), np.int32(244)], [np.int32(580), np.int32(244)], [np.int32(580), np.int32(276)], [np.int32(528), np.int32(276)]], Text='min', Conf=1.0000
+  20: Bbox=[[np.int32(1009), np.int32(247)], [np.int32(1101), np.int32(247)], [np.int32(1101), np.int32(283)], [np.int32(1009), np.int32(283)]], Text='WL M?', Conf=0.4347
+  21: Bbox=[[np.int32(95), np.int32(251)], [np.int32(135), np.int32(251)], [np.int32(135), np.int32(287)], [np.int32(95), np.int32(287)]], Text='M?', Conf=0.3084
+  22: Bbox=[[np.int32(189), np.int32(253)], [np.int32(229), np.int32(253)], [np.int32(229), np.int32(289)], [np.int32(189), np.int32(289)]], Text='M?', Conf=0.8410
+  23: Bbox=[[np.int32(618), np.int32(260)], [np.int32(650), np.int32(260)], [np.int32(650), np.int32(292)], [np.int32(618), np.int32(292)]], Text='%', Conf=0.9982
+  24: Bbox=[[np.int32(818), np.int32(260)], [np.int32(854), np.int32(260)], [np.int32(854), np.int32(290)], [np.int32(818), np.int32(290)]], Text='M:', Conf=0.3659
+
+--- Running OCR on diagnostics/pdf1_page-2.png ---
+Total detected regions: 371
+  0: Bbox=[[np.float64(1191.2844582472), np.float64(6.064520359600371)], [np.float64(1329.98014876084), np.float64(29.601985123916005)], [np.float64(1321.7155417528), np.float64(68.93547964039963)], [np.float64(1182.01985123916), np.float64(44.398014876084)]], Text='dwinopn', Conf=0.3264
+  1: Bbox=[[np.int32(1096), np.int32(10)], [np.int32(1180), np.int32(10)], [np.int32(1180), np.int32(42)], [np.int32(1096), np.int32(42)]], Text='heabo)', Conf=0.1563
+  2: Bbox=[[np.int32(976), np.int32(12)], [np.int32(1074), np.int32(12)], [np.int32(1074), np.int32(44)], [np.int32(976), np.int32(44)]], Text='voihta', Conf=0.1468
+  3: Bbox=[[np.int32(817), np.int32(17)], [np.int32(947), np.int32(17)], [np.int32(947), np.int32(53)], [np.int32(817), np.int32(53)]], Text='tordensal', Conf=0.6691
+  4: Bbox=[[np.float64(31.13701426866951), np.float64(21.460327110472072)], [np.float64(119.59550561797752), np.float64(13.247191011235955)], [np.float64(121.86298573133048), np.float64(47.53967288952793)], [np.float64(32.40449438202247), np.float64(55.752808988764045)]], Text='Askt', Conf=0.2780
+  5: Bbox=[[np.int32(705), np.int32(25)], [np.int32(800), np.int32(25)], [np.int32(800), np.int32(57)], [np.int32(705), np.int32(57)]], Text='Common', Conf=0.6333
+  6: Bbox=[[np.int32(461), np.int32(29)], [np.int32(577), np.int32(29)], [np.int32(577), np.int32(71)], [np.int32(461), np.int32(71)]], Text='Cboed', Conf=0.5781
+  7: Bbox=[[np.int32(418), np.int32(34)], [np.int32(456), np.int32(34)], [np.int32(456), np.int32(60)], [np.int32(418), np.int32(60)]], Text='JU', Conf=0.3387
+  8: Bbox=[[np.float64(308.97191949374644), np.float64(38.552263139368925)], [np.float64(414.68439303398196), np.float64(28.44267923305917)], [np.float64(416.02808050625356), np.float64(62.447736860631075)], [np.float64(310.31560696601804), np.float64(72.55732076694083)]], Text='Ceubel', Conf=0.3622
+  9: Bbox=[[np.int32(27), np.int32(45)], [np.int32(211), np.int32(45)], [np.int32(211), np.int32(105)], [np.int32(27), np.int32(105)]], Text='Ovbv_ Jaab', Conf=0.2738
+  10: Bbox=[[np.int32(221), np.int32(45)], [np.int32(328), np.int32(45)], [np.int32(328), np.int32(107)], [np.int32(221), np.int32(107)]], Text='St.oda', Conf=0.1905
+  11: Bbox=[[np.int32(420), np.int32(68)], [np.int32(448), np.int32(68)], [np.int32(448), np.int32(94)], [np.int32(420), np.int32(94)]], Text='6', Conf=0.9968
+  12: Bbox=[[np.int32(458), np.int32(72)], [np.int32(516), np.int32(72)], [np.int32(516), np.int32(98)], [np.int32(458), np.int32(98)]], Text='2SY', Conf=0.5350
+  13: Bbox=[[np.int32(1008), np.int32(76)], [np.int32(1054), np.int32(76)], [np.int32(1054), np.int32(104)], [np.int32(1008), np.int32(104)]], Text='SRB', Conf=0.5550
+  14: Bbox=[[np.float64(351.2562854188427), np.float64(77.55879958637979)], [np.float64(415.6926629793122), np.float64(71.6772883610396)], [np.float64(416.7437145811573), np.float64(96.44120041362021)], [np.float64(353.3073370206878), np.float64(102.3227116389604)]], Text='30y/', Conf=0.4576
+  15: Bbox=[[np.int32(1078), np.int32(78)], [np.int32(1192), np.int32(78)], [np.int32(1192), np.int32(126)], [np.int32(1078), np.int32(126)]], Text='RDH', Conf=0.9999
+  16: Bbox=[[np.int32(241), np.int32(85)], [np.int32(269), np.int32(85)], [np.int32(269), np.int32(103)], [np.int32(241), np.int32(103)]], Text='m', Conf=0.9885
+  17: Bbox=[[np.float64(85.57178534410684), np.float64(85.62921361939232)], [np.float64(229.65204196408547), np.float64(71.16737740808755)], [np.float64(232.42821465589316), np.float64(112.37078638060768)], [np.float64(88.34795803591454), np.float64(126.83262259191245)]], Text='Cyculalss', Conf=0.1891
+  18: Bbox=[[np.int32(349), np.int32(105)], [np.int32(515), np.int32(105)], [np.int32(515), np.int32(144)], [np.int32(349), np.int32(144)]], Text='s/6 4oz:', Conf=0.0659
+  19: Bbox=[[np.int32(152), np.int32(114)], [np.int32(224), np.int32(114)], [np.int32(224), np.int32(140)], [np.int32(152), np.int32(140)]], Text='mod', Conf=0.9838
+  20: Bbox=[[np.int32(88), np.int32(116)], [np.int32(135), np.int32(116)], [np.int32(135), np.int32(147)], [np.int32(88), np.int32(147)]], Text='LE', Conf=0.2837
+  21: Bbox=[[np.int32(461), np.int32(145)], [np.int32(589), np.int32(145)], [np.int32(589), np.int32(181)], [np.int32(461), np.int32(181)]], Text='Chips Fill', Conf=0.9998
+  22: Bbox=[[np.int32(996), np.int32(164)], [np.int32(1126), np.int32(164)], [np.int32(1126), np.int32(196)], [np.int32(996), np.int32(196)]], Text='Warm Fill', Conf=0.8868
+  23: Bbox=[[np.int32(462), np.int32(186)], [np.int32(588), np.int32(186)], [np.int32(588), np.int32(218)], [np.int32(462), np.int32(218)]], Text='Cool Pad', Conf=0.9996
+  24: Bbox=[[np.int32(157), np.int32(187)], [np.int32(207), np.int32(187)], [np.int32(207), np.int32(225)], [np.int32(157), np.int32(225)]], Text='Dig', Conf=1.0000
+
+--- Running OCR on diagnostics/pdf1_page-3.png ---
+Total detected regions: 336
+  0: Bbox=[[np.int32(1014), np.int32(114)], [np.int32(1080), np.int32(114)], [np.int32(1080), np.int32(144)], [np.int32(1014), np.int32(144)]], Text='Date', Conf=1.0000
+  1: Bbox=[[np.int32(1168), np.int32(116)], [np.int32(1210), np.int32(116)], [np.int32(1210), np.int32(142)], [np.int32(1168), np.int32(142)]], Text='04', Conf=0.9982
+  2: Bbox=[[np.int32(1228), np.int32(116)], [np.int32(1312), np.int32(116)], [np.int32(1312), np.int32(144)], [np.int32(1228), np.int32(144)]], Text='202 6', Conf=0.9949
+  3: Bbox=[[np.int32(1107), np.int32(117)], [np.int32(1159), np.int32(117)], [np.int32(1159), np.int32(137)], [np.int32(1107), np.int32(137)]], Text='0 | -', Conf=0.6735
+  4: Bbox=[[np.int32(80), np.int32(146)], [np.int32(122), np.int32(146)], [np.int32(122), np.int32(178)], [np.int32(80), np.int32(178)]], Text='Dis.', Conf=0.9842
+  5: Bbox=[[np.int32(320), np.int32(164)], [np.int32(507), np.int32(164)], [np.int32(507), np.int32(206)], [np.int32(320), np.int32(206)]], Text='Displacement', Conf=1.0000
+  6: Bbox=[[np.int32(747), np.int32(171)], [np.int32(889), np.int32(171)], [np.int32(889), np.int32(212)], [np.int32(747), np.int32(212)]], Text='Pump Out', Conf=0.9939
+  7: Bbox=[[np.int32(67), np.int32(175)], [np.int32(136), np.int32(175)], [np.int32(136), np.int32(216)], [np.int32(67), np.int32(216)]], Text='Temp.', Conf=0.5582
+  8: Bbox=[[np.int32(1211), np.int32(184)], [np.int32(1284), np.int32(184)], [np.int32(1284), np.int32(222)], [np.int32(1211), np.int32(222)]], Text='Total', Conf=1.0000
+  9: Bbox=[[np.int32(1058), np.int32(198)], [np.int32(1098), np.int32(198)], [np.int32(1098), np.int32(228)], [np.int32(1058), np.int32(228)]], Text='WI', Conf=0.9238
+  10: Bbox=[[np.int32(1126), np.int32(202)], [np.int32(1174), np.int32(202)], [np.int32(1174), np.int32(232)], [np.int32(1126), np.int32(232)]], Text='WL', Conf=0.9992
+  11: Bbox=[[np.int32(954), np.int32(216)], [np.int32(1028), np.int32(216)], [np.int32(1028), np.int32(248)], [np.int32(954), np.int32(248)]], Text='KNo:', Conf=0.5696
+  12: Bbox=[[np.int32(1207), np.int32(219)], [np.int32(1289), np.int32(219)], [np.int32(1289), np.int32(257)], [np.int32(1207), np.int32(257)]], Text='Cycle', Conf=1.0000
+  13: Bbox=[[np.int32(1051), np.int32(233)], [np.int32(1101), np.int32(233)], [np.int32(1101), np.int32(269)], [np.int32(1051), np.int32(269)]], Text='gpl', Conf=0.9996
+  14: Bbox=[[np.int32(1134), np.int32(234)], [np.int32(1166), np.int32(234)], [np.int32(1166), np.int32(266)], [np.int32(1134), np.int32(266)]], Text='%', Conf=0.9976
+  15: Bbox=[[np.int32(378), np.int32(236)], [np.int32(606), np.int32(236)], [np.int32(606), np.int32(264)], [np.int32(378), np.int32(264)]], Text='Return |Return Return', Conf=0.5714
+  16: Bbox=[[np.int32(624), np.int32(240)], [np.int32(674), np.int32(240)], [np.int32(674), np.int32(266)], [np.int32(624), np.int32(266)]], Text='Total', Conf=0.9999
+  17: Bbox=[[np.int32(139), np.int32(241)], [np.int32(218), np.int32(241)], [np.int32(218), np.int32(279)], [np.int32(139), np.int32(279)]], Text='From', Conf=1.0000
+  18: Bbox=[[np.int32(78), np.int32(242)], [np.int32(128), np.int32(242)], [np.int32(128), np.int32(274)], [np.int32(78), np.int32(274)]], Text='TIB', Conf=0.9976
+  19: Bbox=[[np.int32(242), np.int32(244)], [np.int32(278), np.int32(244)], [np.int32(278), np.int32(276)], [np.int32(242), np.int32(276)]], Text='To', Conf=0.9999
+  20: Bbox=[[np.int32(312), np.int32(246)], [np.int32(364), np.int32(246)], [np.int32(364), np.int32(278)], [np.int32(312), np.int32(278)]], Text='min', Conf=1.0000
+  21: Bbox=[[np.int32(609), np.int32(251)], [np.int32(769), np.int32(251)], [np.int32(769), np.int32(295)], [np.int32(609), np.int32(295)]], Text='Volume/ From', Conf=0.5070
+  22: Bbox=[[np.int32(1212), np.int32(252)], [np.int32(1282), np.int32(252)], [np.int32(1282), np.int32(284)], [np.int32(1212), np.int32(284)]], Text='Time', Conf=0.9999
+  23: Bbox=[[np.int32(804), np.int32(254)], [np.int32(840), np.int32(254)], [np.int32(840), np.int32(286)], [np.int32(804), np.int32(286)]], Text='To', Conf=0.9999
+  24: Bbox=[[np.int32(880), np.int32(256)], [np.int32(934), np.int32(256)], [np.int32(934), np.int32(286)], [np.int32(880), np.int32(286)]], Text='min', Conf=0.9999
+
+--- Running OCR on diagnostics/pdf1_page-4.png ---
+Total detected regions: 360
+  0: Bbox=[[np.int32(942), np.int32(160)], [np.int32(1060), np.int32(160)], [np.int32(1060), np.int32(192)], [np.int32(942), np.int32(192)]], Text='TTTITAT', Conf=0.9982
+  1: Bbox=[[np.int32(508), np.int32(178)], [np.int32(576), np.int32(178)], [np.int32(576), np.int32(210)], [np.int32(508), np.int32(210)]], Text='Total', Conf=1.0000
+  2: Bbox=[[np.int32(96), np.int32(188)], [np.int32(176), np.int32(188)], [np.int32(176), np.int32(220)], [np.int32(96), np.int32(220)]], Text='Batch', Conf=0.9985
+  3: Bbox=[[np.int32(191), np.int32(189)], [np.int32(243), np.int32(189)], [np.int32(243), np.int32(227)], [np.int32(191), np.int32(227)]], Text='Dig', Conf=1.0000
+  4: Bbox=[[np.int32(308), np.int32(194)], [np.int32(440), np.int32(194)], [np.int32(440), np.int32(226)], [np.int32(308), np.int32(226)]], Text='C-2 Initial', Conf=0.8055
+  5: Bbox=[[np.int32(590), np.int32(196)], [np.int32(664), np.int32(196)], [np.int32(664), np.int32(228)], [np.int32(590), np.int32(228)]], Text='Return', Conf=1.0000
+  6: Bbox=[[np.int32(913), np.int32(196)], [np.int32(1087), np.int32(196)], [np.int32(1087), np.int32(240)], [np.int32(913), np.int32(240)]], Text='Temperature', Conf=1.0000
+  7: Bbox=[[np.int32(516), np.int32(212)], [np.int32(568), np.int32(212)], [np.int32(568), np.int32(242)], [np.int32(516), np.int32(242)]], Text='H.F', Conf=0.7736
+  8: Bbox=[[np.int32(112), np.int32(222)], [np.int32(156), np.int32(222)], [np.int32(156), np.int32(252)], [np.int32(112), np.int32(252)]], Text='No.', Conf=0.9329
+  9: Bbox=[[np.int32(192), np.int32(222)], [np.int32(236), np.int32(222)], [np.int32(236), np.int32(254)], [np.int32(192), np.int32(254)]], Text='No.', Conf=0.8923
+  10: Bbox=[[np.int32(596), np.int32(228)], [np.int32(654), np.int32(228)], [np.int32(654), np.int32(258)], [np.int32(596), np.int32(258)]], Text='to 'B'', Conf=0.9701
+  11: Bbox=[[np.int32(264), np.int32(232)], [np.int32(310), np.int32(232)], [np.int32(310), np.int32(262)], [np.int32(264), np.int32(262)]], Text='WL', Conf=0.9982
+  12: Bbox=[[np.int32(420), np.int32(234)], [np.int32(488), np.int32(234)], [np.int32(488), np.int32(266)], [np.int32(420), np.int32(266)]], Text='Total', Conf=1.0000
+  13: Bbox=[[np.int32(523), np.int32(239)], [np.int32(565), np.int32(239)], [np.int32(565), np.int32(275)], [np.int32(523), np.int32(275)]], Text='M?', Conf=0.6658
+  14: Bbox=[[np.int32(1202), np.int32(246)], [np.int32(1226), np.int32(246)], [np.int32(1226), np.int32(274)], [np.int32(1202), np.int32(274)]], Text='H', Conf=0.9757
+  15: Bbox=[[np.int32(329), np.int32(247)], [np.int32(407), np.int32(247)], [np.int32(407), np.int32(283)], [np.int32(329), np.int32(283)]], Text='WL M', Conf=0.9462
+  16: Bbox=[[np.float64(950.9563638994289), np.float64(253.13854642788692)], [np.float64(1007.7453167102761), np.float64(263.59550623364646)], [np.float64(1001.0436361005711), np.float64(297.8614535721131)], [np.float64(944.2546832897239), np.float64(287.40449376635354)]], Text='Top', Conf=0.9998
+  17: Bbox=[[np.float64(1107.9563638994289), np.float64(253.13854642788692)], [np.float64(1167.7684105268709), np.float64(263.65870133789343)], [np.float64(1161.0436361005711), np.float64(297.8614535721131)], [np.float64(1101.2315894731291), np.float64(287.34129866210657)]], Text='Avg:', Conf=0.8380
+  18: Bbox=[[np.int32(676), np.int32(254)], [np.int32(750), np.int32(254)], [np.int32(750), np.int32(286)], [np.int32(676), np.int32(286)]], Text='From', Conf=0.9993
+  19: Bbox=[[np.float64(1256.9820268028814), np.float64(254.1317018509494)], [np.float64(1335.8746554641762), np.float64(266.00649859892917)], [np.float64(1329.0179731971186), np.float64(299.8682981490506)], [np.float64(1250.1253445358238), np.float64(287.99350140107083)]], Text='Templ', Conf=0.6597
+  20: Bbox=[[np.int32(784), np.int32(256)], [np.int32(820), np.int32(256)], [np.int32(820), np.int32(288)], [np.int32(784), np.int32(288)]], Text='To', Conf=0.9999
+  21: Bbox=[[np.int32(1014), np.int32(257)], [np.int32(1097), np.int32(257)], [np.int32(1097), np.int32(293)], [np.int32(1014), np.int32(293)]], Text='IBottom]', Conf=0.7616
+  22: Bbox=[[np.int32(864), np.int32(258)], [np.int32(918), np.int32(258)], [np.int32(918), np.int32(288)], [np.int32(864), np.int32(288)]], Text='min', Conf=0.9999
+  23: Bbox=[[np.int32(272), np.int32(264)], [np.int32(304), np.int32(264)], [np.int32(304), np.int32(296)], [np.int32(272), np.int32(296)]], Text='%', Conf=0.9999
+  24: Bbox=[[np.int32(434), np.int32(264)], [np.int32(472), np.int32(264)], [np.int32(472), np.int32(296)], [np.int32(434), np.int32(296)]], Text='M?', Conf=0.3691

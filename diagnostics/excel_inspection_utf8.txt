@@ -1,0 +1,201 @@
+=== Comparing expected output Excel files structure ===
+File: RDH%20PROCESS%2001042026.xlsx
+Sheets: ['RDH PROCESS 01042026']
+Active Sheet Dimensions: A1:BH19
+Shape of df: (18, 60)
+Column names, types, and sample non-null values:
+  - batch_no: type=int64, sample=1, num_non_null=18
+  - digester: type=str, sample=III, num_non_null=18
+  - row_no: type=int64, sample=1, num_non_null=18
+  - warm_wbl_m3: type=str, sample=190/200, num_non_null=18
+  - warm_total_m3: type=str, sample=200/210, num_non_null=18
+  - warm_temp: type=int64, sample=116, num_non_null=18
+  - hot_from: type=str, sample=02:22, num_non_null=18
+  - hot_to: type=str, sample=03:16, num_non_null=18
+  - hot_min: type=int64, sample=54, num_non_null=18
+  - c1_wl_pct: type=float64, sample=2.0, num_non_null=18
+  - c1_wl_m3: type=str, sample=8.00/7.97, num_non_null=18
+  - c1_wl_bl_m3: type=str, sample=40/42, num_non_null=18
+  - c2_initial_wl_pct: type=float64, sample=4.36, num_non_null=18
+  - c2_initial_wl_m3: type=str, sample=17.44/17.41, num_non_null=18
+  - c2_initial_total_m3: type=str, sample=50/59, num_non_null=18
+  - hf_temp: type=int64, sample=138, num_non_null=18
+  - p1_row_confidence: type=str, sample=high, num_non_null=16
+  - cool_from: type=str, sample=01:36, num_non_null=18
+  - cool_to: type=str, sample=01:59, num_non_null=18
+  - cool_min: type=int64, sample=23, num_non_null=18
+  - cool_chips_wt: type=str, sample=-, num_non_null=16
+  - cool_wl_pct: type=float64, sample=0.7, num_non_null=16
+  - cool_wl_m3: type=str, sample=2.80/2.82, num_non_null=18
+  - cool_total_m3: type=str, sample=40/40, num_non_null=18
+  - warm_from: type=str, sample=01:59, num_non_null=18
+  - warm_to: type=str, sample=02:22, num_non_null=18
+  - warm_min: type=int64, sample=23, num_non_null=18
+  - warm_wl_pct: type=float64, sample=2.5, num_non_null=18
+  - warm_wl_m3: type=str, sample=10.00/10.07, num_non_null=18
+  - p2_row_confidence: type=str, sample=high, num_non_null=16
+  - dis_temp: type=str, sample=99/150, num_non_null=18
+  - disp_from: type=str, sample=04:51, num_non_null=18
+  - disp_to: type=str, sample=5:34, num_non_null=18
+  - disp_min: type=int64, sample=43, num_non_null=18
+  - return_to_c2: type=str, sample=120/120, num_non_null=18
+  - return_to_c1: type=str, sample=40/40, num_non_null=18
+  - return_to_b: type=str, sample=40/40, num_non_null=18
+  - total_volume: type=str, sample=200/200, num_non_null=18
+  - pump_from: type=str, sample=5:34, num_non_null=18
+  - pump_to: type=str, sample=6:07, num_non_null=18
+  - pump_min: type=int64, sample=32, num_non_null=18
+  - k_no: type=float64, sample=20.8, num_non_null=6
+  - wi_gpl: type=float64, sample=105.0, num_non_null=18
+  - wl_pct: type=float64, sample=26.0, num_non_null=16
+  - total_cycle_time: type=str, sample=270/-, num_non_null=18
+  - p3_row_confidence: type=str, sample=high, num_non_null=15
+  - p4_c2_initial_wl_pct: type=float64, sample=16.44, num_non_null=18
+  - p4_c2_initial_wl_m3: type=str, sample=65.76/65.79, num_non_null=18
+  - p4_c2_initial_total_m3: type=str, sample=110/119, num_non_null=18
+  - total_hf_m3: type=str, sample=200/221, num_non_null=18
+  - p4_return_to_b: type=str, sample=173/173, num_non_null=18
+  - ttt_tat_from: type=str, sample=03:16, num_non_null=18
+  - ttt_tat_to: type=str, sample=04:51, num_non_null=18
+  - ttt_tat_min: type=int64, sample=95, num_non_null=18
+  - top_temp: type=int64, sample=169, num_non_null=18
+  - bottom_temp: type=str, sample=158/158, num_non_null=18
+  - avg_temp: type=int64, sample=166, num_non_null=18
+  - h_factor: type=str, sample=501/697, num_non_null=18
+  - temp: type=int64, sample=167, num_non_null=18
+  - p4_row_confidence: type=str, sample=high, num_non_null=16
+============================================================
+File: RDH%20PROCESS%2002042026.xlsx
+Sheets: ['RDH PROCESS 02042026']
+Active Sheet Dimensions: A1:BI19
+Shape of df: (18, 61)
+Column names, types, and sample non-null values:
+  - batch_no: type=int64, sample=19, num_non_null=18
+  - digester: type=str, sample=II, num_non_null=18
+  - row_no: type=int64, sample=1, num_non_null=18
+  - warm_wbl_m3: type=str, sample=190/196, num_non_null=18
+  - warm_total_m3: type=str, sample=200/206, num_non_null=18
+  - warm_temp: type=int64, sample=109, num_non_null=18
+  - hot_from: type=str, sample=3:35, num_non_null=18
+  - hot_to: type=str, sample=5:03, num_non_null=18
+  - hot_min: type=int64, sample=88, num_non_null=18
+  - c1_wl_pct: type=float64, sample=2.0, num_non_null=18
+  - c1_wl_m3: type=str, sample=8.00/7.96, num_non_null=18
+  - c1_wl_bl_m3: type=str, sample=50/50, num_non_null=18
+  - c2_initial_wl_pct: type=float64, sample=4.36, num_non_null=18
+  - c2_initial_wl_m3: type=str, sample=17.44/17.41, num_non_null=18
+  - c2_initial_total_m3: type=str, sample=50/55, num_non_null=18
+  - hf_temp: type=int64, sample=147, num_non_null=18
+  - p1_row_confidence: type=str, sample=high, num_non_null=18
+  - cool_from: type=str, sample=1:44, num_non_null=18
+  - cool_to: type=str, sample=2:45, num_non_null=18
+  - cool_min: type=int64, sample=59, num_non_null=18
+  - cool_chips_wt: type=str, sample=-, num_non_null=18
+  - cool_wl_pct: type=float64, sample=0.7, num_non_null=18
+  - cool_wl_m3: type=str, sample=2.80/2.82, num_non_null=18
+  - cool_total_m3: type=str, sample=40/36, num_non_null=18
+  - warm_from: type=str, sample=2:45, num_non_null=18
+  - warm_to: type=str, sample=3:35, num_non_null=18
+  - warm_min: type=int64, sample=50, num_non_null=18
+  - warm_wl_pct: type=float64, sample=2.5, num_non_null=18
+  - warm_wl_m3: type=str, sample=10.00/10.09, num_non_null=18
+  - p2_row_confidence: type=str, sample=high, num_non_null=18
+  - dis_temp: type=str, sample=110/121, num_non_null=18
+  - t_b: type=str, sample=N/A, num_non_null=0
+  - disp_from: type=str, sample=5:55, num_non_null=18
+  - disp_to: type=str, sample=6:39, num_non_null=18
+  - disp_min: type=int64, sample=44, num_non_null=18
+  - return_to_c2: type=str, sample=120/120, num_non_null=18
+  - return_to_c1: type=str, sample=30/30, num_non_null=18
+  - return_to_b: type=str, sample=90/90, num_non_null=18
+  - total_volume: type=str, sample=240/240, num_non_null=18
+  - pump_from: type=str, sample=6:40, num_non_null=18
+  - pump_to: type=str, sample=7:15, num_non_null=18
+  - pump_min: type=int64, sample=34, num_non_null=18
+  - k_no: type=float64, sample=19.4, num_non_null=6
+  - wi_gpl: type=float64, sample=105.0, num_non_null=18
+  - wl_pct: type=float64, sample=26.0, num_non_null=18
+  - total_cycle_time: type=str, sample=330/86, num_non_null=18
+  - p3_row_confidence: type=str, sample=high, num_non_null=18
+  - p4_c2_initial_wl_pct: type=float64, sample=16.44, num_non_null=18
+  - p4_c2_initial_wl_m3: type=str, sample=65.76/65.77, num_non_null=18
+  - p4_c2_initial_total_m3: type=str, sample=110/125, num_non_null=18
+  - total_hf_m3: type=str, sample=200/220, num_non_null=18
+  - p4_return_to_b: type=str, sample=172/172, num_non_null=18
+  - ttt_tat_from: type=str, sample=5:03, num_non_null=18
+  - ttt_tat_to: type=str, sample=5:55, num_non_null=18
+  - ttt_tat_min: type=int64, sample=52, num_non_null=18
+  - top_temp: type=int64, sample=160, num_non_null=18
+  - bottom_temp: type=str, sample=140/163, num_non_null=18
+  - avg_temp: type=int64, sample=163, num_non_null=18
+  - h_factor: type=str, sample=501/620, num_non_null=18
+  - temp: type=int64, sample=165, num_non_null=18
+  - p4_row_confidence: type=str, sample=high, num_non_null=18
+============================================================
+File: RDH%20PROCESS%2003042026.xlsx
+Sheets: ['RDH PROCESS 03042026']
+Active Sheet Dimensions: A1:BI19
+Shape of df: (18, 61)
+Column names, types, and sample non-null values:
+  - digester: type=str, sample=III, num_non_null=18
+  - batch_no: type=int64, sample=37, num_non_null=18
+  - row_no: type=int64, sample=1, num_non_null=18
+  - warm_wbl_m3: type=str, sample=185/191, num_non_null=18
+  - warm_total_m3: type=str, sample=200/201, num_non_null=18
+  - warm_temp: type=int64, sample=102, num_non_null=18
+  - hot_from: type=str, sample=3:22, num_non_null=18
+  - hot_to: type=str, sample=4:12, num_non_null=18
+  - hot_min: type=int64, sample=50, num_non_null=18
+  - c1_wl_pct: type=float64, sample=2.0, num_non_null=18
+  - c1_wl_m3: type=str, sample=8.25/8.10, num_non_null=18
+  - c1_wl_bl_m3: type=str, sample=65/76, num_non_null=18
+  - c2_initial_wl_pct: type=float64, sample=4.36, num_non_null=18
+  - c2_initial_wl_m3: type=str, sample=17.99/17.63, num_non_null=18
+  - c2_initial_total_m3: type=str, sample=30/33, num_non_null=18
+  - hf_temp: type=int64, sample=145, num_non_null=18
+  - p1_row_confidence: type=str, sample=high, num_non_null=18
+  - cool_from: type=str, sample=2:36, num_non_null=18
+  - cool_to: type=str, sample=3:00, num_non_null=18
+  - cool_min: type=int64, sample=24, num_non_null=18
+  - cool_chips_wt: type=str, sample=-, num_non_null=18
+  - cool_wl_pct: type=float64, sample=0.7, num_non_null=18
+  - cool_wl_m3: type=str, sample=2.85/2.86, num_non_null=18
+  - cool_total_m3: type=str, sample=40/40, num_non_null=18
+  - warm_from: type=str, sample=3:00, num_non_null=18
+  - warm_to: type=str, sample=3:22, num_non_null=18
+  - warm_min: type=int64, sample=22, num_non_null=18
+  - warm_wl_pct: type=float64, sample=25.0, num_non_null=18
+  - warm_wl_m3: type=str, sample=10.21/10.25, num_non_null=18
+  - p2_row_confidence: type=str, sample=high, num_non_null=18
+  - dis_temp: type=str, sample=105/112, num_non_null=18
+  - t_b: type=str, sample=N/A, num_non_null=0
+  - disp_from: type=str, sample=5:42, num_non_null=18
+  - disp_to: type=str, sample=6:40, num_non_null=18
+  - disp_min: type=int64, sample=57, num_non_null=18
+  - return_to_c2: type=str, sample=120/120, num_non_null=18
+  - return_to_c1: type=str, sample=30/30, num_non_null=18
+  - return_to_b: type=str, sample=90/90, num_non_null=18
+  - total_volume: type=str, sample=240/240, num_non_null=18
+  - pump_from: type=str, sample=6:41, num_non_null=18
+  - pump_to: type=str, sample=7:27, num_non_null=18
+  - pump_min: type=int64, sample=45, num_non_null=18
+  - k_no: type=float64, sample=21.1, num_non_null=9
+  - wi_gpl: type=float64, sample=101.0, num_non_null=18
+  - wl_pct: type=float64, sample=26.0, num_non_null=18
+  - total_cycle_time: type=str, sample=290/16, num_non_null=18
+  - p3_row_confidence: type=str, sample=high, num_non_null=18
+  - p4_c2_initial_wl_pct: type=float64, sample=16.44, num_non_null=18
+  - p4_c2_initial_wl_m3: type=str, sample=67.83/66.86, num_non_null=18
+  - p4_c2_initial_total_m3: type=str, sample=110/121, num_non_null=18
+  - total_hf_m3: type=str, sample=200/232, num_non_null=18
+  - p4_return_to_b: type=str, sample=145/145, num_non_null=18
+  - ttt_tat_from: type=str, sample=4:12, num_non_null=18
+  - ttt_tat_to: type=str, sample=5:12, num_non_null=18
+  - ttt_tat_min: type=int64, sample=90, num_non_null=18
+  - top_temp: type=int64, sample=172, num_non_null=18
+  - bottom_temp: type=str, sample=154/154, num_non_null=18
+  - avg_temp: type=int64, sample=166, num_non_null=18
+  - h_factor: type=str, sample=501/633, num_non_null=18
+  - temp: type=int64, sample=165, num_non_null=18
+  - p4_row_confidence: type=str, sample=high, num_non_null=18
+============================================================

@@ -1,0 +1,6518 @@
+[
+  {
+    "batch_no": {
+      "value": 1,
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "1"
+    },
+    "digester": {
+      "value": "III",
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "III"
+    },
+    "row_no": {
+      "value": 1,
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "1"
+    },
+    "warm_wbl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "warm_total_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "warm_temp": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "hot_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "hot_to": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "hot_min": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "c1_wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "c1_wl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "c1_wl_bl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "c2_initial_wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "c2_initial_wl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "c2_initial_total_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "hf_temp": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p1_row_confidence": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_to": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_min": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_chips_wt": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_wl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_total_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "warm_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "warm_to": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "warm_min": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "warm_wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "warm_wl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p2_row_confidence": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "dis_temp": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "disp_from": {
+      "value": "DHk 48",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "DHk 48"
+    },
+    "disp_to": {
+      "value": "14*05",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "14*05"
+    },
+    "disp_min": {
+      "value": "t6",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "t6"
+    },
+    "return_to_c2": {
+      "value": "4xv",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "4xv"
+    },
+    "return_to_c1": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "return_to_b": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "total_volume": {
+      "value": "0",
+      "conf": 0.1867769913106665,
+      "status": "Review Required",
+      "original": "0"
+    },
+    "pump_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "pump_to": {
+      "value": "3",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "3"
+    },
+    "pump_min": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "k_no": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "wi_gpl": {
+      "value": "#+06\" |14 '33",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "#+06\" |14 '33"
+    },
+    "wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "total_cycle_time": {
+      "value": "2k",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "2k"
+    },
+    "p3_row_confidence": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p4_c2_initial_wl_pct": {
+      "value": "04",
+      "conf": 0.9645151990110957,
+      "status": "High Confidence",
+      "original": "04"
+    },
+    "p4_c2_initial_wl_m3": {
+      "value": "Wj",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "Wj"
+    },
+    "p4_c2_initial_total_m3": {
+      "value": "Jblk",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "Jblk"
+    },
+    "total_hf_m3": {
+      "value": "B1 B8",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "B1 B8"
+    },
+    "p4_return_to_b": {
+      "value": "1",
+      "conf": 0.6951590560860588,
+      "status": "Review Required",
+      "original": "1"
+    },
+    "ttt_tat_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "ttt_tat_to": {
+      "value": "220",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "220"
+    },
+    "ttt_tat_min": {
+      "value": "1z",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "1z"
+    },
+    "top_temp": {
+      "value": "6  21",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "6  21"
+    },
+    "bottom_temp": {
+      "value": "7357",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "7357"
+    },
+    "avg_temp": {
+      "value": "45",
+      "conf": 0.5098806095417957,
+      "status": "Review Required",
+      "original": "45"
+    },
+    "h_factor": {
+      "value": "I63",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "I63"
+    },
+    "temp": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p4_row_confidence": {
+      "value": "[by_",
+      "conf": 0.28375133872032166,
+      "status": "Review Required",
+      "original": "[by_"
+    }
+  },
+  {
+    "batch_no": {
+      "value": 2,
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "2"
+    },
+    "digester": {
+      "value": "III",
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "III"
+    },
+    "row_no": {
+      "value": 2,
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "2"
+    },
+    "warm_wbl_m3": {
+      "value": "22 : 22/02:b",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "22 : 22/02:b"
+    },
+    "warm_total_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "warm_temp": {
+      "value": "54",
+      "conf": 0.6749552440685431,
+      "status": "Review Required",
+      "original": "54"
+    },
+    "hot_from": {
+      "value": "2 .0",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "2 .0"
+    },
+    "hot_to": {
+      "value": "8 7.9z 00",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "8 7.9z 00"
+    },
+    "hot_min": {
+      "value": "4h2",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "4h2"
+    },
+    "c1_wl_pct": {
+      "value": "4.36",
+      "conf": 0.8095493316650391,
+      "status": "Review Required",
+      "original": "4.36"
+    },
+    "c1_wl_m3": {
+      "value": "12.44",
+      "conf": 0.98,
+      "status": "Auto-Corrected",
+      "original": "17.44"
+    },
+    "c1_wl_bl_m3": {
+      "value": "s(s9",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "s(s9"
+    },
+    "c2_initial_wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "c2_initial_wl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "c2_initial_total_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "hf_temp": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p1_row_confidence": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_to": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_min": {
+      "value": "PL26",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "PL26"
+    },
+    "cool_chips_wt": {
+      "value": "OL'Sq",
+      "conf": 0.1288591109110643,
+      "status": "Review Required",
+      "original": "OL'Sq"
+    },
+    "cool_wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_wl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_total_m3": {
+      "value": "23",
+      "conf": 0.9983957623361474,
+      "status": "High Confidence",
+      "original": "23"
+    },
+    "warm_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "warm_to": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "warm_min": {
+      "value": "2 82 2 .82",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "2 82 2 .82"
+    },
+    "warm_wl_pct": {
+      "value": "le",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "le"
+    },
+    "warm_wl_m3": {
+      "value": "Ol ' Sa",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "Ol ' Sa"
+    },
+    "p2_row_confidence": {
+      "value": "02 : 22",
+      "conf": 0.7450701569334057,
+      "status": "Review Required",
+      "original": "02 : 22"
+    },
+    "dis_temp": {
+      "value": "3",
+      "conf": 0.25031821118313147,
+      "status": "Review Required",
+      "original": "3"
+    },
+    "disp_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "disp_to": {
+      "value": "1S: 42",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "1S: 42"
+    },
+    "disp_min": {
+      "value": "6 (",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "6 ("
+    },
+    "return_to_c2": {
+      "value": "09",
+      "conf": 0.3949806862029814,
+      "status": "Review Required",
+      "original": "09"
+    },
+    "return_to_c1": {
+      "value": "42",
+      "conf": 0.2,
+      "status": "Review Required",
+      "original": "42"
+    },
+    "return_to_b": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "total_volume": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "pump_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "pump_to": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "pump_min": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "k_no": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "wi_gpl": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "total_cycle_time": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p3_row_confidence": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p4_c2_initial_wl_pct": {
+      "value": "05",
+      "conf": 0.9993261384114894,
+      "status": "High Confidence",
+      "original": "05"
+    },
+    "p4_c2_initial_wl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p4_c2_initial_total_m3": {
+      "value": "(6. 44",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "(6. 44"
+    },
+    "total_hf_m3": {
+      "value": "66-2&",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "66-2&"
+    },
+    "p4_return_to_b": {
+      "value": "Ba H9",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "Ba H9"
+    },
+    "ttt_tat_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "ttt_tat_to": {
+      "value": "202 28",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "202 28"
+    },
+    "ttt_tat_min": {
+      "value": "4",
+      "conf": 0.20754612700537578,
+      "status": "Review Required",
+      "original": "4"
+    },
+    "top_temp": {
+      "value": "3\"4D",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "3\"4D"
+    },
+    "bottom_temp": {
+      "value": "2L8",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "2L8"
+    },
+    "avg_temp": {
+      "value": "9 7",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "9 7"
+    },
+    "h_factor": {
+      "value": "1b5",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "1b5"
+    },
+    "temp": {
+      "value": "766",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "766"
+    },
+    "p4_row_confidence": {
+      "value": "(6 3",
+      "conf": 0.8117627501487732,
+      "status": "High Confidence",
+      "original": "(6 3"
+    }
+  },
+  {
+    "batch_no": {
+      "value": 3,
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "3"
+    },
+    "digester": {
+      "value": "IV",
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "IV"
+    },
+    "row_no": {
+      "value": 3,
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "3"
+    },
+    "warm_wbl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "warm_total_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "warm_temp": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "hot_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "hot_to": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "hot_min": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "c1_wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "c1_wl_m3": {
+      "value": "LLLL",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "LLLL"
+    },
+    "c1_wl_bl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "c2_initial_wl_pct": {
+      "value": "438",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "438"
+    },
+    "c2_initial_wl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "c2_initial_total_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "hf_temp": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p1_row_confidence": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_to": {
+      "value": "I",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "I"
+    },
+    "cool_min": {
+      "value": "02 : 24/02:96",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "02 : 24/02:96"
+    },
+    "cool_chips_wt": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_wl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_total_m3": {
+      "value": "21",
+      "conf": 0.5479872893408614,
+      "status": "Review Required",
+      "original": "21"
+    },
+    "warm_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "warm_to": {
+      "value": "0,+",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "0,+"
+    },
+    "warm_min": {
+      "value": "2.82 2.82",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "2.82 2.82"
+    },
+    "warm_wl_pct": {
+      "value": "R |1",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "R |1"
+    },
+    "warm_wl_m3": {
+      "value": "02 :06",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "02 :06"
+    },
+    "p2_row_confidence": {
+      "value": "02.29",
+      "conf": 0.6796016116512483,
+      "status": "Review Required",
+      "original": "02.29"
+    },
+    "dis_temp": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "disp_from": {
+      "value": "Iai4L",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "Iai4L"
+    },
+    "disp_to": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "disp_min": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "return_to_c2": {
+      "value": "[60",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "[60"
+    },
+    "return_to_c1": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "return_to_b": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "total_volume": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "pump_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "pump_to": {
+      "value": "22",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "22"
+    },
+    "pump_min": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "k_no": {
+      "value": "1S: 42/16 :IS",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "1S: 42/16 :IS"
+    },
+    "wi_gpl": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "total_cycle_time": {
+      "value": "3 }",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "3 }"
+    },
+    "p3_row_confidence": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p4_c2_initial_wl_pct": {
+      "value": "5",
+      "conf": 0.44554481713953464,
+      "status": "Review Required",
+      "original": "5"
+    },
+    "p4_c2_initial_wl_m3": {
+      "value": "2",
+      "conf": 0.9920288069985794,
+      "status": "High Confidence",
+      "original": "2"
+    },
+    "p4_c2_initial_total_m3": {
+      "value": "1bhL [8h e",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "1bhL [8h e"
+    },
+    "total_hf_m3": {
+      "value": "[eze",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "[eze"
+    },
+    "p4_return_to_b": {
+      "value": "Je L10R",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "Je L10R"
+    },
+    "ttt_tat_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "ttt_tat_to": {
+      "value": "282 729",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "282 729"
+    },
+    "ttt_tat_min": {
+      "value": "E",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "E"
+    },
+    "top_temp": {
+      "value": "8'82",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "8'82"
+    },
+    "bottom_temp": {
+      "value": "13z",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "13z"
+    },
+    "avg_temp": {
+      "value": "[ba",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "[ba"
+    },
+    "h_factor": {
+      "value": "16.4",
+      "conf": 0.2,
+      "status": "Review Required",
+      "original": "16.4"
+    },
+    "temp": {
+      "value": "152",
+      "conf": 0.98,
+      "status": "Auto-Corrected",
+      "original": "157"
+    },
+    "p4_row_confidence": {
+      "value": "Ibo",
+      "conf": 0.2799912577360749,
+      "status": "Review Required",
+      "original": "Ibo"
+    }
+  },
+  {
+    "batch_no": {
+      "value": 4,
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "4"
+    },
+    "digester": {
+      "value": "III",
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "III"
+    },
+    "row_no": {
+      "value": 4,
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "4"
+    },
+    "warm_wbl_m3": {
+      "value": "03.29lo+'25",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "03.29lo+'25"
+    },
+    "warm_total_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "warm_temp": {
+      "value": "56",
+      "conf": 0.798112419970607,
+      "status": "Review Required",
+      "original": "56"
+    },
+    "hot_from": {
+      "value": "2 '0",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "2 '0"
+    },
+    "hot_to": {
+      "value": "8_e2 1.82",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "8_e2 1.82"
+    },
+    "hot_min": {
+      "value": "4/e",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "4/e"
+    },
+    "c1_wl_pct": {
+      "value": "4.3",
+      "conf": 0.8871130551361992,
+      "status": "Review Required",
+      "original": "4.3"
+    },
+    "c1_wl_m3": {
+      "value": "L1+4 D56e",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "L1+4 D56e"
+    },
+    "c1_wl_bl_m3": {
+      "value": "5o  bo",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "5o  bo"
+    },
+    "c2_initial_wl_pct": {
+      "value": "148",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "148"
+    },
+    "c2_initial_wl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "c2_initial_total_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "hf_temp": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p1_row_confidence": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_to": {
+      "value": "W",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "W"
+    },
+    "cool_min": {
+      "value": "02*410",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "02*410"
+    },
+    "cool_chips_wt": {
+      "value": "Olt _' 02",
+      "conf": 0.10702900196594722,
+      "status": "Review Required",
+      "original": "Olt _' 02"
+    },
+    "cool_wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_wl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_total_m3": {
+      "value": "22",
+      "conf": 0.48883507529226133,
+      "status": "Review Required",
+      "original": "22"
+    },
+    "warm_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "warm_to": {
+      "value": "0.7",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "0.7"
+    },
+    "warm_min": {
+      "value": "2.82 282",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "2.82 282"
+    },
+    "warm_wl_pct": {
+      "value": "@lle",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "@lle"
+    },
+    "warm_wl_m3": {
+      "value": "04 ! e2",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "04 ! e2"
+    },
+    "p2_row_confidence": {
+      "value": "0+29",
+      "conf": 0.1678091585636139,
+      "status": "Review Required",
+      "original": "0+29"
+    },
+    "dis_temp": {
+      "value": "12",
+      "conf": 0.2,
+      "status": "Review Required",
+      "original": "12"
+    },
+    "disp_from": {
+      "value": "16:22",
+      "conf": 0.6822919920524748,
+      "status": "Review Required",
+      "original": "16:22"
+    },
+    "disp_to": {
+      "value": "Ii? : ",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "Ii? : "
+    },
+    "disp_min": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "return_to_c2": {
+      "value": "#9",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "#9"
+    },
+    "return_to_c1": {
+      "value": "2",
+      "conf": 0.3061562840631247,
+      "status": "Review Required",
+      "original": "2"
+    },
+    "return_to_b": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "total_volume": {
+      "value": "723",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "723"
+    },
+    "pump_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "pump_to": {
+      "value": "2",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "2"
+    },
+    "pump_min": {
+      "value": "(7*12",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "(7*12"
+    },
+    "k_no": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "wi_gpl": {
+      "value": "17.45",
+      "conf": 0.9680031853294581,
+      "status": "High Confidence",
+      "original": "17.45"
+    },
+    "wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "total_cycle_time": {
+      "value": "33",
+      "conf": 0.9972496785120482,
+      "status": "High Confidence",
+      "original": "33"
+    },
+    "p3_row_confidence": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p4_c2_initial_wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p4_c2_initial_wl_m3": {
+      "value": "1",
+      "conf": 0.34615768397617686,
+      "status": "Review Required",
+      "original": "1"
+    },
+    "p4_c2_initial_total_m3": {
+      "value": "Ibhl",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "Ibhl"
+    },
+    "total_hf_m3": {
+      "value": "6629",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "6629"
+    },
+    "p4_return_to_b": {
+      "value": "709",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "709"
+    },
+    "ttt_tat_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "ttt_tat_to": {
+      "value": "203",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "203"
+    },
+    "ttt_tat_min": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "top_temp": {
+      "value": "LL3}",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "LL3}"
+    },
+    "bottom_temp": {
+      "value": "1M4r",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "1M4r"
+    },
+    "avg_temp": {
+      "value": "T",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "T"
+    },
+    "h_factor": {
+      "value": "166",
+      "conf": 0.7475073893357613,
+      "status": "Review Required",
+      "original": "166"
+    },
+    "temp": {
+      "value": "Tp",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "Tp"
+    },
+    "p4_row_confidence": {
+      "value": "1b3",
+      "conf": 0.6048011994208852,
+      "status": "Review Required",
+      "original": "1b3"
+    }
+  },
+  {
+    "batch_no": {
+      "value": 5,
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "5"
+    },
+    "digester": {
+      "value": "III",
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "III"
+    },
+    "row_no": {
+      "value": 5,
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "5"
+    },
+    "warm_wbl_m3": {
+      "value": "olL'29",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "olL'29"
+    },
+    "warm_total_m3": {
+      "value": "5.20",
+      "conf": 0.5208813548088074,
+      "status": "Review Required",
+      "original": "5.20"
+    },
+    "warm_temp": {
+      "value": "51",
+      "conf": 0.9981295298810394,
+      "status": "High Confidence",
+      "original": "51"
+    },
+    "hot_from": {
+      "value": "2.0",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "2.0"
+    },
+    "hot_to": {
+      "value": "822 41",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "822 41"
+    },
+    "hot_min": {
+      "value": "Alke",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "Alke"
+    },
+    "c1_wl_pct": {
+      "value": "46",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "46"
+    },
+    "c1_wl_m3": {
+      "value": "I 42",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "I 42"
+    },
+    "c1_wl_bl_m3": {
+      "value": "5/58",
+      "conf": 0.941705584526062,
+      "status": "Review Required",
+      "original": "5/58"
+    },
+    "c2_initial_wl_pct": {
+      "value": "146",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "146"
+    },
+    "c2_initial_wl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "c2_initial_total_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "hf_temp": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p1_row_confidence": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_from": {
+      "value": "04",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "04"
+    },
+    "cool_to": {
+      "value": "3",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "3"
+    },
+    "cool_min": {
+      "value": "Oh:35",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "Oh:35"
+    },
+    "cool_chips_wt": {
+      "value": "04+458",
+      "conf": 0.2983276877979432,
+      "status": "Review Required",
+      "original": "04+458"
+    },
+    "cool_wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_wl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_total_m3": {
+      "value": "23",
+      "conf": 0.9999399834152334,
+      "status": "High Confidence",
+      "original": "23"
+    },
+    "warm_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "warm_to": {
+      "value": "0,",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "0,"
+    },
+    "warm_min": {
+      "value": "2.82 2.32",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "2.82 2.32"
+    },
+    "warm_wl_pct": {
+      "value": "@le",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "@le"
+    },
+    "warm_wl_m3": {
+      "value": "D'58",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "D'58"
+    },
+    "p2_row_confidence": {
+      "value": "5.20",
+      "conf": 0.6998594999313354,
+      "status": "Review Required",
+      "original": "5.20"
+    },
+    "dis_temp": {
+      "value": "E",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "E"
+    },
+    "disp_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "disp_to": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "disp_min": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "return_to_c2": {
+      "value": "31",
+      "conf": 0.16540734111418307,
+      "status": "Review Required",
+      "original": "31"
+    },
+    "return_to_c1": {
+      "value": "3",
+      "conf": 0.2425839105146821,
+      "status": "Review Required",
+      "original": "3"
+    },
+    "return_to_b": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "total_volume": {
+      "value": "52",
+      "conf": 0.12439136326977525,
+      "status": "Review Required",
+      "original": "52"
+    },
+    "pump_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "pump_to": {
+      "value": "576",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "576"
+    },
+    "pump_min": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "k_no": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "wi_gpl": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "total_cycle_time": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p3_row_confidence": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p4_c2_initial_wl_pct": {
+      "value": "08",
+      "conf": 0.9970602601189705,
+      "status": "High Confidence",
+      "original": "08"
+    },
+    "p4_c2_initial_wl_m3": {
+      "value": "T",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "T"
+    },
+    "p4_c2_initial_total_m3": {
+      "value": "lb uk",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "lb uk"
+    },
+    "total_hf_m3": {
+      "value": "32",
+      "conf": 0.4755659147011501,
+      "status": "Review Required",
+      "original": "32"
+    },
+    "p4_return_to_b": {
+      "value": "E",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "E"
+    },
+    "ttt_tat_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "ttt_tat_to": {
+      "value": "38",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "38"
+    },
+    "ttt_tat_min": {
+      "value": "#}",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "#}"
+    },
+    "top_temp": {
+      "value": "145",
+      "conf": 0.3042234105798687,
+      "status": "Review Required",
+      "original": "145"
+    },
+    "bottom_temp": {
+      "value": "Mri4",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "Mri4"
+    },
+    "avg_temp": {
+      "value": "ME",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "ME"
+    },
+    "h_factor": {
+      "value": "124",
+      "conf": 0.2,
+      "status": "Review Required",
+      "original": "124"
+    },
+    "temp": {
+      "value": "S2 4z",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "S2 4z"
+    },
+    "p4_row_confidence": {
+      "value": "LLz",
+      "conf": 0.9492975074583044,
+      "status": "High Confidence",
+      "original": "LLz"
+    }
+  },
+  {
+    "batch_no": {
+      "value": 6,
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "6"
+    },
+    "digester": {
+      "value": "I",
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "I"
+    },
+    "row_no": {
+      "value": 6,
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "6"
+    },
+    "warm_wbl_m3": {
+      "value": "5.0",
+      "conf": 0.9381264279388908,
+      "status": "Review Required",
+      "original": "5.0"
+    },
+    "warm_total_m3": {
+      "value": "6'2L",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "6'2L"
+    },
+    "warm_temp": {
+      "value": "51",
+      "conf": 0.7130703141584671,
+      "status": "Review Required",
+      "original": "51"
+    },
+    "hot_from": {
+      "value": "9.0",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "9.0"
+    },
+    "hot_to": {
+      "value": "E02 9-F0",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "E02 9-F0"
+    },
+    "hot_min": {
+      "value": "4ol#g",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "4ol#g"
+    },
+    "c1_wl_pct": {
+      "value": "4 36",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "4 36"
+    },
+    "c1_wl_m3": {
+      "value": "'3442",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "'3442"
+    },
+    "c1_wl_bl_m3": {
+      "value": "bo/10",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "bo/10"
+    },
+    "c2_initial_wl_pct": {
+      "value": "144",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "144"
+    },
+    "c2_initial_wl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "c2_initial_total_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "hf_temp": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p1_row_confidence": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_from": {
+      "value": "5",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "5"
+    },
+    "cool_to": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_min": {
+      "value": "6.09",
+      "conf": 0.4604249596595764,
+      "status": "Review Required",
+      "original": "6.09"
+    },
+    "cool_chips_wt": {
+      "value": "6'31",
+      "conf": 0.5390027917472564,
+      "status": "Review Required",
+      "original": "6'31"
+    },
+    "cool_wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_wl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_total_m3": {
+      "value": "2 2",
+      "conf": 0.4970981496125956,
+      "status": "Review Required",
+      "original": "2 2"
+    },
+    "warm_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "warm_to": {
+      "value": "0.7",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "0.7"
+    },
+    "warm_min": {
+      "value": "225 80_",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "225 80_"
+    },
+    "warm_wl_pct": {
+      "value": "4014 0",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "4014 0"
+    },
+    "warm_wl_m3": {
+      "value": "6 '31",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "6 '31"
+    },
+    "p2_row_confidence": {
+      "value": "6.152",
+      "conf": 0.2369923161396904,
+      "status": "Review Required",
+      "original": "6.152"
+    },
+    "dis_temp": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "disp_from": {
+      "value": "12'29",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "12'29"
+    },
+    "disp_to": {
+      "value": "18.27",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "18.27"
+    },
+    "disp_min": {
+      "value": "60",
+      "conf": 0.6168947602608771,
+      "status": "Review Required",
+      "original": "60"
+    },
+    "return_to_c2": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "return_to_c1": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "return_to_b": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "total_volume": {
+      "value": "25",
+      "conf": 0.7649069479958343,
+      "status": "Review Required",
+      "original": "25"
+    },
+    "pump_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "pump_to": {
+      "value": "228",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "228"
+    },
+    "pump_min": {
+      "value": "68;30",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "68;30"
+    },
+    "k_no": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "wi_gpl": {
+      "value": "I9 062",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "I9 062"
+    },
+    "wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "total_cycle_time": {
+      "value": "30",
+      "conf": 0.2747753083901518,
+      "status": "Review Required",
+      "original": "30"
+    },
+    "p3_row_confidence": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p4_c2_initial_wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p4_c2_initial_wl_m3": {
+      "value": "M",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "M"
+    },
+    "p4_c2_initial_total_m3": {
+      "value": "16 '44",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "16 '44"
+    },
+    "total_hf_m3": {
+      "value": "L626 6z.52",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "L626 6z.52"
+    },
+    "p4_return_to_b": {
+      "value": "I60",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "I60"
+    },
+    "ttt_tat_from": {
+      "value": "L6z",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "L6z"
+    },
+    "ttt_tat_to": {
+      "value": "280 [98",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "280 [98"
+    },
+    "ttt_tat_min": {
+      "value": "122",
+      "conf": 0.98,
+      "status": "Auto-Corrected",
+      "original": "172"
+    },
+    "top_temp": {
+      "value": "MZL",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "MZL"
+    },
+    "bottom_temp": {
+      "value": "(6 :22",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "(6 :22"
+    },
+    "avg_temp": {
+      "value": "M",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "M"
+    },
+    "h_factor": {
+      "value": "167",
+      "conf": 0.9695860614161698,
+      "status": "High Confidence",
+      "original": "167"
+    },
+    "temp": {
+      "value": "#",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "#"
+    },
+    "p4_row_confidence": {
+      "value": "165",
+      "conf": 0.5948839472857879,
+      "status": "Review Required",
+      "original": "165"
+    }
+  },
+  {
+    "batch_no": {
+      "value": 7,
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "7"
+    },
+    "digester": {
+      "value": "III",
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "III"
+    },
+    "row_no": {
+      "value": 7,
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "7"
+    },
+    "warm_wbl_m3": {
+      "value": "6*53",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "6*53"
+    },
+    "warm_total_m3": {
+      "value": "14p",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "14p"
+    },
+    "warm_temp": {
+      "value": "46",
+      "conf": 0.787617802526208,
+      "status": "Review Required",
+      "original": "46"
+    },
+    "hot_from": {
+      "value": "2.0",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "2.0"
+    },
+    "hot_to": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "hot_min": {
+      "value": "4p(40",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "4p(40"
+    },
+    "c1_wl_pct": {
+      "value": "43b",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "43b"
+    },
+    "c1_wl_m3": {
+      "value": "I1' 14",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "I1' 14"
+    },
+    "c1_wl_bl_m3": {
+      "value": "50 [5 |",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "50 [5 |"
+    },
+    "c2_initial_wl_pct": {
+      "value": "1h2",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "1h2"
+    },
+    "c2_initial_wl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "c2_initial_total_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "hf_temp": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p1_row_confidence": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_from": {
+      "value": "0b",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "0b"
+    },
+    "cool_to": {
+      "value": "I",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "I"
+    },
+    "cool_min": {
+      "value": "Txb",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "Txb"
+    },
+    "cool_chips_wt": {
+      "value": "1  %6",
+      "conf": 0.21052614809897713,
+      "status": "Review Required",
+      "original": "1  %6"
+    },
+    "cool_wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_wl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_total_m3": {
+      "value": "2",
+      "conf": 0.2,
+      "status": "Review Required",
+      "original": "2"
+    },
+    "warm_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "warm_to": {
+      "value": "01?",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "01?"
+    },
+    "warm_min": {
+      "value": "3 . 2562",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "3 . 2562"
+    },
+    "warm_wl_pct": {
+      "value": "@blho",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "@blho"
+    },
+    "warm_wl_m3": {
+      "value": "7 %8",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "7 %8"
+    },
+    "p2_row_confidence": {
+      "value": "8.3",
+      "conf": 0.1543709845692655,
+      "status": "Review Required",
+      "original": "8.3"
+    },
+    "dis_temp": {
+      "value": "3",
+      "conf": 0.1028715950408321,
+      "status": "Review Required",
+      "original": "3"
+    },
+    "disp_from": {
+      "value": "-(9 16",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "-(9 16"
+    },
+    "disp_to": {
+      "value": "19.5",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "19.5"
+    },
+    "disp_min": {
+      "value": "42",
+      "conf": 0.7500535316268818,
+      "status": "Review Required",
+      "original": "42"
+    },
+    "return_to_c2": {
+      "value": "455",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "455"
+    },
+    "return_to_c1": {
+      "value": "30",
+      "conf": 0.2,
+      "status": "Review Required",
+      "original": "30"
+    },
+    "return_to_b": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "total_volume": {
+      "value": "5",
+      "conf": 0.5788165554002411,
+      "status": "Review Required",
+      "original": "5"
+    },
+    "pump_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "pump_to": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "pump_min": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "k_no": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "wi_gpl": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "total_cycle_time": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p3_row_confidence": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p4_c2_initial_wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p4_c2_initial_wl_m3": {
+      "value": "1",
+      "conf": 0.6876296265386941,
+      "status": "Review Required",
+      "original": "1"
+    },
+    "p4_c2_initial_total_m3": {
+      "value": "Lbk [LzZ",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "Lbk [LzZ"
+    },
+    "total_hf_m3": {
+      "value": "l66.26",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "l66.26"
+    },
+    "p4_return_to_b": {
+      "value": "48",
+      "conf": 0.1306926781549189,
+      "status": "Review Required",
+      "original": "48"
+    },
+    "ttt_tat_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "ttt_tat_to": {
+      "value": "20 2y",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "20 2y"
+    },
+    "ttt_tat_min": {
+      "value": "%",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "%"
+    },
+    "top_temp": {
+      "value": "15S",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "15S"
+    },
+    "bottom_temp": {
+      "value": "(7-29",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "(7-29"
+    },
+    "avg_temp": {
+      "value": "92",
+      "conf": 0.47506593768788546,
+      "status": "Review Required",
+      "original": "92"
+    },
+    "h_factor": {
+      "value": "163",
+      "conf": 0.9961426397815365,
+      "status": "High Confidence",
+      "original": "163"
+    },
+    "temp": {
+      "value": "LSl 749",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "LSl 749"
+    },
+    "p4_row_confidence": {
+      "value": "164",
+      "conf": 0.9651477985740254,
+      "status": "High Confidence",
+      "original": "164"
+    }
+  },
+  {
+    "batch_no": {
+      "value": 8,
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "8"
+    },
+    "digester": {
+      "value": "IV",
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "IV"
+    },
+    "row_no": {
+      "value": 8,
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "8"
+    },
+    "warm_wbl_m3": {
+      "value": "&5",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "&5"
+    },
+    "warm_total_m3": {
+      "value": "8.s",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "8.s"
+    },
+    "warm_temp": {
+      "value": "38",
+      "conf": 0.7995267043126265,
+      "status": "Review Required",
+      "original": "38"
+    },
+    "hot_from": {
+      "value": "2'O",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "2'O"
+    },
+    "hot_to": {
+      "value": "2. 8'e",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "2. 8'e"
+    },
+    "hot_min": {
+      "value": "helze",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "helze"
+    },
+    "c1_wl_pct": {
+      "value": "k.%",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "k.%"
+    },
+    "c1_wl_m3": {
+      "value": "17'62 75L",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "17'62 75L"
+    },
+    "c1_wl_bl_m3": {
+      "value": "s/",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "s/"
+    },
+    "c2_initial_wl_pct": {
+      "value": "'Ep",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "'Ep"
+    },
+    "c2_initial_wl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "c2_initial_total_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "hf_temp": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p1_row_confidence": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_from": {
+      "value": "07",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "07"
+    },
+    "cool_to": {
+      "value": "5",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "5"
+    },
+    "cool_min": {
+      "value": "16.02",
+      "conf": 0.98,
+      "status": "Auto-Corrected",
+      "original": "16.07"
+    },
+    "cool_chips_wt": {
+      "value": "1p34",
+      "conf": 0.6316841244697571,
+      "status": "Review Required",
+      "original": "1p34"
+    },
+    "cool_wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_wl_m3": {
+      "value": "27",
+      "conf": 0.9999971340155042,
+      "status": "High Confidence",
+      "original": "27"
+    },
+    "cool_total_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "warm_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "warm_to": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "warm_min": {
+      "value": "2.82 24z",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "2.82 24z"
+    },
+    "warm_wl_pct": {
+      "value": "LgLe",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "LgLe"
+    },
+    "warm_wl_m3": {
+      "value": "[b3y",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "[b3y"
+    },
+    "p2_row_confidence": {
+      "value": "LbS",
+      "conf": 0.17208711982864264,
+      "status": "Review Required",
+      "original": "LbS"
+    },
+    "dis_temp": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "disp_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "disp_to": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "disp_min": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "return_to_c2": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "return_to_c1": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "return_to_b": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "total_volume": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "pump_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "pump_to": {
+      "value": "42L0",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "42L0"
+    },
+    "pump_min": {
+      "value": "1vs7",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "1vs7"
+    },
+    "k_no": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "wi_gpl": {
+      "value": "2o.,24",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "2o.,24"
+    },
+    "wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "total_cycle_time": {
+      "value": "2 %",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "2 %"
+    },
+    "p3_row_confidence": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p4_c2_initial_wl_pct": {
+      "value": "((",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "(("
+    },
+    "p4_c2_initial_wl_m3": {
+      "value": "1",
+      "conf": 0.20760921106419605,
+      "status": "Review Required",
+      "original": "1"
+    },
+    "p4_c2_initial_total_m3": {
+      "value": "Il + &",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "Il + &"
+    },
+    "total_hf_m3": {
+      "value": "66.26 LE2e",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "66.26 LE2e"
+    },
+    "p4_return_to_b": {
+      "value": "17 6 (07",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "17 6 (07"
+    },
+    "ttt_tat_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "ttt_tat_to": {
+      "value": "213 L2C",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "213 L2C"
+    },
+    "ttt_tat_min": {
+      "value": "72 772",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "72 772"
+    },
+    "top_temp": {
+      "value": "12:36",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "12:36"
+    },
+    "bottom_temp": {
+      "value": "[9'16",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "[9'16"
+    },
+    "avg_temp": {
+      "value": "[oo",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "[oo"
+    },
+    "h_factor": {
+      "value": "L6?",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "L6?"
+    },
+    "temp": {
+      "value": "135 T6S",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "135 T6S"
+    },
+    "p4_row_confidence": {
+      "value": "166",
+      "conf": 0.778201183284213,
+      "status": "Review Required",
+      "original": "166"
+    }
+  },
+  {
+    "batch_no": {
+      "value": 9,
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "9"
+    },
+    "digester": {
+      "value": "III",
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "III"
+    },
+    "row_no": {
+      "value": 9,
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "9"
+    },
+    "warm_wbl_m3": {
+      "value": "to SY",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "to SY"
+    },
+    "warm_total_m3": {
+      "value": "LZ",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "LZ"
+    },
+    "warm_temp": {
+      "value": "38",
+      "conf": 0.9994555904252305,
+      "status": "High Confidence",
+      "original": "38"
+    },
+    "hot_from": {
+      "value": "2.",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "2."
+    },
+    "hot_to": {
+      "value": "823 06",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "823 06"
+    },
+    "hot_min": {
+      "value": "kelzo",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "kelzo"
+    },
+    "c1_wl_pct": {
+      "value": "4.36",
+      "conf": 0.8872463751219886,
+      "status": "Review Required",
+      "original": "4.36"
+    },
+    "c1_wl_m3": {
+      "value": "JZSZ LSZ",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "JZSZ LSZ"
+    },
+    "c1_wl_bl_m3": {
+      "value": "5D (b",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "5D (b"
+    },
+    "c2_initial_wl_pct": {
+      "value": "14)",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "14)"
+    },
+    "c2_initial_wl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "c2_initial_total_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "hf_temp": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p1_row_confidence": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_from": {
+      "value": "8",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "8"
+    },
+    "cool_to": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_min": {
+      "value": "10C",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "10C"
+    },
+    "cool_chips_wt": {
+      "value": "JJo",
+      "conf": 0.36671399833457297,
+      "status": "Review Required",
+      "original": "JJo"
+    },
+    "cool_wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_wl_m3": {
+      "value": "20",
+      "conf": 0.8490040710684341,
+      "status": "Review Required",
+      "original": "20"
+    },
+    "cool_total_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "warm_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "warm_to": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "warm_min": {
+      "value": "252 234",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "252 234"
+    },
+    "warm_wl_pct": {
+      "value": "4oze",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "4oze"
+    },
+    "warm_wl_m3": {
+      "value": "IL2",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "IL2"
+    },
+    "p2_row_confidence": {
+      "value": "1LSS",
+      "conf": 0.18963231146335602,
+      "status": "Review Required",
+      "original": "1LSS"
+    },
+    "dis_temp": {
+      "value": "J856",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "J856"
+    },
+    "disp_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "disp_to": {
+      "value": "1A57a4tlso",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "1A57a4tlso"
+    },
+    "disp_min": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "return_to_c2": {
+      "value": "372",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "372"
+    },
+    "return_to_c1": {
+      "value": "3956",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "3956"
+    },
+    "return_to_b": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "total_volume": {
+      "value": "lS [30",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "lS [30"
+    },
+    "pump_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "pump_to": {
+      "value": "249 4240",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "249 4240"
+    },
+    "pump_min": {
+      "value": "28550",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "28550"
+    },
+    "k_no": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "wi_gpl": {
+      "value": "2.22",
+      "conf": 0.3870543837547302,
+      "status": "Review Required",
+      "original": "2.22"
+    },
+    "wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "total_cycle_time": {
+      "value": "3",
+      "conf": 0.2,
+      "status": "Review Required",
+      "original": "3"
+    },
+    "p3_row_confidence": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p4_c2_initial_wl_pct": {
+      "value": "(2_",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "(2_"
+    },
+    "p4_c2_initial_wl_m3": {
+      "value": "Cv",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "Cv"
+    },
+    "p4_c2_initial_total_m3": {
+      "value": "l6  42",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "l6  42"
+    },
+    "total_hf_m3": {
+      "value": "66.26 66.2 \u20ac",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "66.26 66.2 \u20ac"
+    },
+    "p4_return_to_b": {
+      "value": "lto",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "lto"
+    },
+    "ttt_tat_from": {
+      "value": "436",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "436"
+    },
+    "ttt_tat_to": {
+      "value": "209 232",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "209 232"
+    },
+    "ttt_tat_min": {
+      "value": "L8 2 132",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "L8 2 132"
+    },
+    "top_temp": {
+      "value": "1.33",
+      "conf": 0.36775243282318115,
+      "status": "Review Required",
+      "original": "1.33"
+    },
+    "bottom_temp": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "avg_temp": {
+      "value": "8 >",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "8 >"
+    },
+    "h_factor": {
+      "value": "162",
+      "conf": 0.9869437815942835,
+      "status": "High Confidence",
+      "original": "162"
+    },
+    "temp": {
+      "value": "'66",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "'66"
+    },
+    "p4_row_confidence": {
+      "value": "(67",
+      "conf": 0.9921225465548943,
+      "status": "High Confidence",
+      "original": "(67"
+    }
+  },
+  {
+    "batch_no": {
+      "value": 10,
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "10"
+    },
+    "digester": {
+      "value": "I",
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "I"
+    },
+    "row_no": {
+      "value": 10,
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "10"
+    },
+    "warm_wbl_m3": {
+      "value": "LBL1\"IE",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "LBL1\"IE"
+    },
+    "warm_total_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "warm_temp": {
+      "value": "46",
+      "conf": 0.9979366085985873,
+      "status": "High Confidence",
+      "original": "46"
+    },
+    "hot_from": {
+      "value": "2.0",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "2.0"
+    },
+    "hot_to": {
+      "value": "8",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "8"
+    },
+    "hot_min": {
+      "value": "4o40",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "4o40"
+    },
+    "c1_wl_pct": {
+      "value": "436",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "436"
+    },
+    "c1_wl_m3": {
+      "value": "153",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "153"
+    },
+    "c1_wl_bl_m3": {
+      "value": "5ol51",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "5ol51"
+    },
+    "c2_initial_wl_pct": {
+      "value": "133",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "133"
+    },
+    "c2_initial_wl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "c2_initial_total_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "hf_temp": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p1_row_confidence": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_to": {
+      "value": "2",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "2"
+    },
+    "cool_min": {
+      "value": "12: 14",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "12: 14"
+    },
+    "cool_chips_wt": {
+      "value": "02b",
+      "conf": 0.1928094953397039,
+      "status": "Review Required",
+      "original": "02b"
+    },
+    "cool_wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_wl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_total_m3": {
+      "value": "22",
+      "conf": 0.8531166046785716,
+      "status": "Review Required",
+      "original": "22"
+    },
+    "warm_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "warm_to": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "warm_min": {
+      "value": "284",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "284"
+    },
+    "warm_wl_pct": {
+      "value": "40/40 12.36",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "40/40 12.36"
+    },
+    "warm_wl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p2_row_confidence": {
+      "value": "13.2 2",
+      "conf": 0.722424189735466,
+      "status": "Review Required",
+      "original": "13.2 2"
+    },
+    "dis_temp": {
+      "value": "h2",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "h2"
+    },
+    "disp_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "disp_to": {
+      "value": "21.25227",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "21.25227"
+    },
+    "disp_min": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "return_to_c2": {
+      "value": "4",
+      "conf": 0.9709624556626615,
+      "status": "High Confidence",
+      "original": "4"
+    },
+    "return_to_c1": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "return_to_b": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "total_volume": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "pump_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "pump_to": {
+      "value": "32Ez22%4",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "32Ez22%4"
+    },
+    "pump_min": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "k_no": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "wi_gpl": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "total_cycle_time": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p3_row_confidence": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p4_c2_initial_wl_pct": {
+      "value": "[3",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "[3"
+    },
+    "p4_c2_initial_wl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p4_c2_initial_total_m3": {
+      "value": "(6.44",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "(6.44"
+    },
+    "total_hf_m3": {
+      "value": "6626 533",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "6626 533"
+    },
+    "p4_return_to_b": {
+      "value": "(19",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "(19"
+    },
+    "ttt_tat_from": {
+      "value": "((c&",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "((c&"
+    },
+    "ttt_tat_to": {
+      "value": "29 -260",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "29 -260"
+    },
+    "ttt_tat_min": {
+      "value": "(52 (56",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "(52 (56"
+    },
+    "top_temp": {
+      "value": "20.86",
+      "conf": 0.9044063936995568,
+      "status": "Review Required",
+      "original": "20.86"
+    },
+    "bottom_temp": {
+      "value": "Hiis 21 25",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "Hiis 21 25"
+    },
+    "avg_temp": {
+      "value": "28",
+      "conf": 0.98,
+      "status": "Auto-Corrected",
+      "original": "78"
+    },
+    "h_factor": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "temp": {
+      "value": "156",
+      "conf": 0.5730493781586385,
+      "status": "Review Required",
+      "original": "156"
+    },
+    "p4_row_confidence": {
+      "value": "(b5",
+      "conf": 0.7613701112386642,
+      "status": "Review Required",
+      "original": "(b5"
+    }
+  },
+  {
+    "batch_no": {
+      "value": 11,
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "11"
+    },
+    "digester": {
+      "value": "III",
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "III"
+    },
+    "row_no": {
+      "value": 11,
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "11"
+    },
+    "warm_wbl_m3": {
+      "value": "17 41 IS : S2 622 (9:6 14.33h1s: s8",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "17 41 IS : S2 622 (9:6 14.33h1s: s8"
+    },
+    "warm_total_m3": {
+      "value": "12L 26;0 +736 18:33",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "12L 26;0 +736 18:33"
+    },
+    "warm_temp": {
+      "value": "8s 5 2 68 9 & 66",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "8s 5 2 68 9 & 66"
+    },
+    "hot_from": {
+      "value": "2 2 2 2.8",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "2 2 2 2.8"
+    },
+    "hot_to": {
+      "value": "8 22 16z 8.96 ge14 8ek 735 1.21 06",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "8 22 16z 8.96 ge14 8ek 735 1.21 06"
+    },
+    "hot_min": {
+      "value": "kelys 12g 4e [49 42/40 40 /39",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "kelys 12g 4e [49 42/40 40 /39"
+    },
+    "c1_wl_pct": {
+      "value": "2.36 4`3E 4.36 4.6 4' 3",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "2.36 4`3E 4.36 4.6 4' 3"
+    },
+    "c1_wl_m3": {
+      "value": "Eix (4.5z 17428 17 S7 1s. > 027 7242 13. 34",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "Eix (4.5z 17428 17 S7 1s. > 027 7242 13. 34"
+    },
+    "c1_wl_bl_m3": {
+      "value": "50 [52 50 /50 Se/ & ? 5764k146",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "50 [52 50 /50 Se/ & ? 5764k146"
+    },
+    "c2_initial_wl_pct": {
+      "value": "05) 129 (43 [42",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "05) 129 (43 [42"
+    },
+    "c2_initial_wl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "c2_initial_total_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "hf_temp": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p1_row_confidence": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_from": {
+      "value": "I0",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "I0"
+    },
+    "cool_to": {
+      "value": "I",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "I"
+    },
+    "cool_min": {
+      "value": "bie /4L",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "bie /4L"
+    },
+    "cool_chips_wt": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_wl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_total_m3": {
+      "value": "22",
+      "conf": 0.7332004139322503,
+      "status": "Review Required",
+      "original": "22"
+    },
+    "warm_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "warm_to": {
+      "value": "0 +",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "0 +"
+    },
+    "warm_min": {
+      "value": "7354",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "7354"
+    },
+    "warm_wl_pct": {
+      "value": "#olto",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "#olto"
+    },
+    "warm_wl_m3": {
+      "value": "Ia*4|",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "Ia*4|"
+    },
+    "p2_row_confidence": {
+      "value": "('02",
+      "conf": 0.34281447529792786,
+      "status": "Review Required",
+      "original": "('02"
+    },
+    "dis_temp": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "disp_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "disp_to": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "disp_min": {
+      "value": "22",
+      "conf": 0.98,
+      "status": "Auto-Corrected",
+      "original": "72"
+    },
+    "return_to_c2": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "return_to_c1": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "return_to_b": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "total_volume": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "pump_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "pump_to": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "pump_min": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "k_no": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "wi_gpl": {
+      "value": "22 4124",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "22 4124"
+    },
+    "wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "total_cycle_time": {
+      "value": "34",
+      "conf": 0.5551562217348222,
+      "status": "Review Required",
+      "original": "34"
+    },
+    "p3_row_confidence": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p4_c2_initial_wl_pct": {
+      "value": "J",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "J"
+    },
+    "p4_c2_initial_wl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p4_c2_initial_total_m3": {
+      "value": "6.44",
+      "conf": 0.3570767641067505,
+      "status": "Review Required",
+      "original": "6.44"
+    },
+    "total_hf_m3": {
+      "value": "66.21",
+      "conf": 0.28586542880995675,
+      "status": "Review Required",
+      "original": "66.21"
+    },
+    "p4_return_to_b": {
+      "value": "L12",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "L12"
+    },
+    "ttt_tat_from": {
+      "value": "IC",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "IC"
+    },
+    "ttt_tat_to": {
+      "value": "2p3",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "2p3"
+    },
+    "ttt_tat_min": {
+      "value": "12",
+      "conf": 0.8008184244718357,
+      "status": "Review Required",
+      "original": "12"
+    },
+    "top_temp": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "bottom_temp": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "avg_temp": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "h_factor": {
+      "value": "LLS",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "LLS"
+    },
+    "temp": {
+      "value": "0",
+      "conf": 0.09592785042561136,
+      "status": "Review Required",
+      "original": "0"
+    },
+    "p4_row_confidence": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    }
+  },
+  {
+    "batch_no": {
+      "value": 12,
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "12"
+    },
+    "digester": {
+      "value": "IV",
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "IV"
+    },
+    "row_no": {
+      "value": 12,
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "12"
+    },
+    "warm_wbl_m3": {
+      "value": "2o.%",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "2o.%"
+    },
+    "warm_total_m3": {
+      "value": "21:5",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "21:5"
+    },
+    "warm_temp": {
+      "value": "gl",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "gl"
+    },
+    "hot_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "hot_to": {
+      "value": "8,9 326",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "8,9 326"
+    },
+    "hot_min": {
+      "value": "48 4-0",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "48 4-0"
+    },
+    "c1_wl_pct": {
+      "value": "4' 36",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "4' 36"
+    },
+    "c1_wl_m3": {
+      "value": "(ZSz",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "(ZSz"
+    },
+    "c1_wl_bl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "c2_initial_wl_pct": {
+      "value": "144",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "144"
+    },
+    "c2_initial_wl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "c2_initial_total_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "hf_temp": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p1_row_confidence": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_to": {
+      "value": "4",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "4"
+    },
+    "cool_min": {
+      "value": "4435",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "4435"
+    },
+    "cool_chips_wt": {
+      "value": "1S: 24",
+      "conf": 0.22550741929963422,
+      "status": "Review Required",
+      "original": "1S: 24"
+    },
+    "cool_wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_wl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_total_m3": {
+      "value": "2 1",
+      "conf": 0.6231312155723572,
+      "status": "Review Required",
+      "original": "2 1"
+    },
+    "warm_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "warm_to": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "warm_min": {
+      "value": "2352 184",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "2352 184"
+    },
+    "warm_wl_pct": {
+      "value": "28, 49",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "28, 49"
+    },
+    "warm_wl_m3": {
+      "value": "15:24",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "15:24"
+    },
+    "p2_row_confidence": {
+      "value": "15:27",
+      "conf": 0.9580597446212462,
+      "status": "High Confidence",
+      "original": "15:27"
+    },
+    "dis_temp": {
+      "value": "1",
+      "conf": 0.06536191239476707,
+      "status": "Review Required",
+      "original": "1"
+    },
+    "disp_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "disp_to": {
+      "value": "23.9423sxL",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "23.9423sxL"
+    },
+    "disp_min": {
+      "value": "52",
+      "conf": 0.9605388688378412,
+      "status": "High Confidence",
+      "original": "52"
+    },
+    "return_to_c2": {
+      "value": "He",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "He"
+    },
+    "return_to_c1": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "return_to_b": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "total_volume": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "pump_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "pump_to": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "pump_min": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "k_no": {
+      "value": "221: H.31",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "221: H.31"
+    },
+    "wi_gpl": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "total_cycle_time": {
+      "value": "3}",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "3}"
+    },
+    "p3_row_confidence": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p4_c2_initial_wl_pct": {
+      "value": "1S",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "1S"
+    },
+    "p4_c2_initial_wl_m3": {
+      "value": "1",
+      "conf": 0.05056640801382262,
+      "status": "Review Required",
+      "original": "1"
+    },
+    "p4_c2_initial_total_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "total_hf_m3": {
+      "value": "LL z ~E532",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "LL z ~E532"
+    },
+    "p4_return_to_b": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "ttt_tat_from": {
+      "value": "4iiz",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "4iiz"
+    },
+    "ttt_tat_to": {
+      "value": "228 322",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "228 322"
+    },
+    "ttt_tat_min": {
+      "value": "17 4122",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "17 4122"
+    },
+    "top_temp": {
+      "value": "21.S2/22'2h",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "21.S2/22'2h"
+    },
+    "bottom_temp": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "avg_temp": {
+      "value": "bz",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "bz"
+    },
+    "h_factor": {
+      "value": "Bl",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "Bl"
+    },
+    "temp": {
+      "value": "TTF Io",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "TTF Io"
+    },
+    "p4_row_confidence": {
+      "value": "(bz",
+      "conf": 0.21916358739434566,
+      "status": "Review Required",
+      "original": "(bz"
+    }
+  },
+  {
+    "batch_no": {
+      "value": 13,
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "13"
+    },
+    "digester": {
+      "value": "III",
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "III"
+    },
+    "row_no": {
+      "value": 13,
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "13"
+    },
+    "warm_wbl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "warm_total_m3": {
+      "value": "21722s8.61",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "21722s8.61"
+    },
+    "warm_temp": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "hot_from": {
+      "value": "2-6",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "2-6"
+    },
+    "hot_to": {
+      "value": "8.28 K-oy",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "8.28 K-oy"
+    },
+    "hot_min": {
+      "value": "4 2/ 44",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "4 2/ 44"
+    },
+    "c1_wl_pct": {
+      "value": "4-2b",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "4-2b"
+    },
+    "c1_wl_m3": {
+      "value": "733",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "733"
+    },
+    "c1_wl_bl_m3": {
+      "value": "5{seky",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "5{seky"
+    },
+    "c2_initial_wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "c2_initial_wl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "c2_initial_total_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "hf_temp": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p1_row_confidence": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_from": {
+      "value": "I2",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "I2"
+    },
+    "cool_to": {
+      "value": "Tv",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "Tv"
+    },
+    "cool_min": {
+      "value": "I6 :sh b:39",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "I6 :sh b:39"
+    },
+    "cool_chips_wt": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_wl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_total_m3": {
+      "value": "2,3",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "2,3"
+    },
+    "warm_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "warm_to": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "warm_min": {
+      "value": "Bt 2 *9",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "Bt 2 *9"
+    },
+    "warm_wl_pct": {
+      "value": "x%e",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "x%e"
+    },
+    "warm_wl_m3": {
+      "value": "(6.'3 9",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "(6.'3 9"
+    },
+    "p2_row_confidence": {
+      "value": "12.4 /",
+      "conf": 0.98,
+      "status": "Auto-Corrected",
+      "original": "17.4 /"
+    },
+    "dis_temp": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "disp_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "disp_to": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "disp_min": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "return_to_c2": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "return_to_c1": {
+      "value": "3",
+      "conf": 0.8024931907818065,
+      "status": "Review Required",
+      "original": "3"
+    },
+    "return_to_b": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "total_volume": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "pump_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "pump_to": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "pump_min": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "k_no": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "wi_gpl": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "total_cycle_time": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p3_row_confidence": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p4_c2_initial_wl_pct": {
+      "value": "[b",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "[b"
+    },
+    "p4_c2_initial_wl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p4_c2_initial_total_m3": {
+      "value": "hb-4Y",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "hb-4Y"
+    },
+    "total_hf_m3": {
+      "value": "H",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "H"
+    },
+    "p4_return_to_b": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "ttt_tat_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "ttt_tat_to": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "ttt_tat_min": {
+      "value": "M",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "M"
+    },
+    "top_temp": {
+      "value": "22s8L0..42",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "22s8L0..42"
+    },
+    "bottom_temp": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "avg_temp": {
+      "value": "3",
+      "conf": 0.2,
+      "status": "Review Required",
+      "original": "3"
+    },
+    "h_factor": {
+      "value": "[0",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "[0"
+    },
+    "temp": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p4_row_confidence": {
+      "value": "1L8",
+      "conf": 0.16915691079111292,
+      "status": "Review Required",
+      "original": "1L8"
+    }
+  },
+  {
+    "batch_no": {
+      "value": 14,
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "14"
+    },
+    "digester": {
+      "value": "I",
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "I"
+    },
+    "row_no": {
+      "value": 14,
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "14"
+    },
+    "warm_wbl_m3": {
+      "value": "23.23",
+      "conf": 0.39423534936150717,
+      "status": "Review Required",
+      "original": "23.23"
+    },
+    "warm_total_m3": {
+      "value": "0.",
+      "conf": 0.16114924717535814,
+      "status": "Review Required",
+      "original": "0."
+    },
+    "warm_temp": {
+      "value": "d",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "d"
+    },
+    "hot_from": {
+      "value": "2.2",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "2.2"
+    },
+    "hot_to": {
+      "value": "8= 29",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "8= 29"
+    },
+    "hot_min": {
+      "value": "4elhe",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "4elhe"
+    },
+    "c1_wl_pct": {
+      "value": "434",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "434"
+    },
+    "c1_wl_m3": {
+      "value": "13444 47k52/s",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "13444 47k52/s"
+    },
+    "c1_wl_bl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "c2_initial_wl_pct": {
+      "value": "ls",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "ls"
+    },
+    "c2_initial_wl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "c2_initial_total_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "hf_temp": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p1_row_confidence": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_from": {
+      "value": "13",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "13"
+    },
+    "cool_to": {
+      "value": "D",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "D"
+    },
+    "cool_min": {
+      "value": "17.LX",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "17.LX"
+    },
+    "cool_chips_wt": {
+      "value": "J8xe",
+      "conf": 0.3491518199443817,
+      "status": "Review Required",
+      "original": "J8xe"
+    },
+    "cool_wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_wl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_total_m3": {
+      "value": "2 2",
+      "conf": 0.4873629846069867,
+      "status": "Review Required",
+      "original": "2 2"
+    },
+    "warm_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "warm_to": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "warm_min": {
+      "value": "L,%z 564",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "L,%z 564"
+    },
+    "warm_wl_pct": {
+      "value": "4zL2",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "4zL2"
+    },
+    "warm_wl_m3": {
+      "value": "(6' [ 6",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "(6' [ 6"
+    },
+    "p2_row_confidence": {
+      "value": "4444}",
+      "conf": 0.22768158446883252,
+      "status": "Review Required",
+      "original": "4444}"
+    },
+    "dis_temp": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "disp_from": {
+      "value": "P02",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "P02"
+    },
+    "disp_to": {
+      "value": "LD",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "LD"
+    },
+    "disp_min": {
+      "value": "S8",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "S8"
+    },
+    "return_to_c2": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "return_to_c1": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "return_to_b": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "total_volume": {
+      "value": "ke",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "ke"
+    },
+    "pump_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "pump_to": {
+      "value": "42",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "42"
+    },
+    "pump_min": {
+      "value": "Lo",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "Lo"
+    },
+    "k_no": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "wi_gpl": {
+      "value": "L4Z",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "L4Z"
+    },
+    "wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "total_cycle_time": {
+      "value": "33",
+      "conf": 0.45572555216621613,
+      "status": "Review Required",
+      "original": "33"
+    },
+    "p3_row_confidence": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p4_c2_initial_wl_pct": {
+      "value": "(7'",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "(7'"
+    },
+    "p4_c2_initial_wl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p4_c2_initial_total_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "total_hf_m3": {
+      "value": "13",
+      "conf": 0.540477390663565,
+      "status": "Review Required",
+      "original": "13"
+    },
+    "p4_return_to_b": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "ttt_tat_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "ttt_tat_to": {
+      "value": "1",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "1"
+    },
+    "ttt_tat_min": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "top_temp": {
+      "value": "032 ['DL",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "032 ['DL"
+    },
+    "bottom_temp": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "avg_temp": {
+      "value": "88",
+      "conf": 0.9993678558092698,
+      "status": "High Confidence",
+      "original": "88"
+    },
+    "h_factor": {
+      "value": "lbl",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "lbl"
+    },
+    "temp": {
+      "value": "#1",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "#1"
+    },
+    "p4_row_confidence": {
+      "value": "Lb3",
+      "conf": 0.669330268771986,
+      "status": "Review Required",
+      "original": "Lb3"
+    }
+  },
+  {
+    "batch_no": {
+      "value": 15,
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "15"
+    },
+    "digester": {
+      "value": "III",
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "III"
+    },
+    "row_no": {
+      "value": 15,
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "15"
+    },
+    "warm_wbl_m3": {
+      "value": "Les26H",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "Les26H"
+    },
+    "warm_total_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "warm_temp": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "hot_from": {
+      "value": "Lo",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "Lo"
+    },
+    "hot_to": {
+      "value": "3",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "3"
+    },
+    "hot_min": {
+      "value": "42/42",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "42/42"
+    },
+    "c1_wl_pct": {
+      "value": "43b",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "43b"
+    },
+    "c1_wl_m3": {
+      "value": "n 1",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "n 1"
+    },
+    "c1_wl_bl_m3": {
+      "value": "9 Lso",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "9 Lso"
+    },
+    "c2_initial_wl_pct": {
+      "value": ")",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": ")"
+    },
+    "c2_initial_wl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "c2_initial_total_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "hf_temp": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p1_row_confidence": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_to": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_min": {
+      "value": "[&24",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "[&24"
+    },
+    "cool_chips_wt": {
+      "value": "[8.23",
+      "conf": 0.198929206938463,
+      "status": "Review Required",
+      "original": "[8.23"
+    },
+    "cool_wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_wl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_total_m3": {
+      "value": "23",
+      "conf": 0.8790245196390666,
+      "status": "Review Required",
+      "original": "23"
+    },
+    "warm_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "warm_to": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "warm_min": {
+      "value": "2.52 285",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "2.52 285"
+    },
+    "warm_wl_pct": {
+      "value": "49",
+      "conf": 0.9298996065008737,
+      "status": "Review Required",
+      "original": "49"
+    },
+    "warm_wl_m3": {
+      "value": "1v' >41",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "1v' >41"
+    },
+    "p2_row_confidence": {
+      "value": "22' 34",
+      "conf": 0.28516562362556513,
+      "status": "Review Required",
+      "original": "22' 34"
+    },
+    "dis_temp": {
+      "value": "Jc",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "Jc"
+    },
+    "disp_from": {
+      "value": "2 `",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "2 `"
+    },
+    "disp_to": {
+      "value": "An",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "An"
+    },
+    "disp_min": {
+      "value": "S)",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "S)"
+    },
+    "return_to_c2": {
+      "value": "3o",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "3o"
+    },
+    "return_to_c1": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "return_to_b": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "total_volume": {
+      "value": "4",
+      "conf": 0.23211830760205832,
+      "status": "Review Required",
+      "original": "4"
+    },
+    "pump_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "pump_to": {
+      "value": "73",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "73"
+    },
+    "pump_min": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "k_no": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "wi_gpl": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "total_cycle_time": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p3_row_confidence": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p4_c2_initial_wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p4_c2_initial_wl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p4_c2_initial_total_m3": {
+      "value": "lbyy",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "lbyy"
+    },
+    "total_hf_m3": {
+      "value": "ES",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "ES"
+    },
+    "p4_return_to_b": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "ttt_tat_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "ttt_tat_to": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "ttt_tat_min": {
+      "value": "Ibz _",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "Ibz _"
+    },
+    "top_temp": {
+      "value": "22k3 23",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "22k3 23"
+    },
+    "bottom_temp": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "avg_temp": {
+      "value": "76",
+      "conf": 0.9950294548680898,
+      "status": "High Confidence",
+      "original": "76"
+    },
+    "h_factor": {
+      "value": "LL&",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "LL&"
+    },
+    "temp": {
+      "value": "I6L",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "I6L"
+    },
+    "p4_row_confidence": {
+      "value": "13",
+      "conf": 0.3599303912140303,
+      "status": "Review Required",
+      "original": "13"
+    }
+  },
+  {
+    "batch_no": {
+      "value": 16,
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "16"
+    },
+    "digester": {
+      "value": "IV",
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "IV"
+    },
+    "row_no": {
+      "value": 16,
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "16"
+    },
+    "warm_wbl_m3": {
+      "value": "0'09s1",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "0'09s1"
+    },
+    "warm_total_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "warm_temp": {
+      "value": "5X",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "5X"
+    },
+    "hot_from": {
+      "value": "2 .8",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "2 .8"
+    },
+    "hot_to": {
+      "value": "803 2",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "803 2"
+    },
+    "hot_min": {
+      "value": "hekLels.gt",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "hekLels.gt"
+    },
+    "c1_wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "c1_wl_m3": {
+      "value": "T727",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "T727"
+    },
+    "c1_wl_bl_m3": {
+      "value": "5)6s",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "5)6s"
+    },
+    "c2_initial_wl_pct": {
+      "value": "[45",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "[45"
+    },
+    "c2_initial_wl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "c2_initial_total_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "hf_temp": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p1_row_confidence": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_to": {
+      "value": "1",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "1"
+    },
+    "cool_min": {
+      "value": "20: 29128.58",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "20: 29128.58"
+    },
+    "cool_chips_wt": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_wl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_total_m3": {
+      "value": "30",
+      "conf": 0.2,
+      "status": "Review Required",
+      "original": "30"
+    },
+    "warm_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "warm_to": {
+      "value": "7",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "7"
+    },
+    "warm_min": {
+      "value": "2,82 2-S4",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "2,82 2-S4"
+    },
+    "warm_wl_pct": {
+      "value": "40",
+      "conf": 0.99655766604957,
+      "status": "High Confidence",
+      "original": "40"
+    },
+    "warm_wl_m3": {
+      "value": "2oS4",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "2oS4"
+    },
+    "p2_row_confidence": {
+      "value": "2138",
+      "conf": 0.3373429477214813,
+      "status": "Review Required",
+      "original": "2138"
+    },
+    "dis_temp": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "disp_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "disp_to": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "disp_min": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "return_to_c2": {
+      "value": "(DC",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "(DC"
+    },
+    "return_to_c1": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "return_to_b": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "total_volume": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "pump_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "pump_to": {
+      "value": "285",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "285"
+    },
+    "pump_min": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "k_no": {
+      "value": "202E2128",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "202E2128"
+    },
+    "wi_gpl": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "total_cycle_time": {
+      "value": "3L",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "3L"
+    },
+    "p3_row_confidence": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p4_c2_initial_wl_pct": {
+      "value": "18",
+      "conf": 0.2,
+      "status": "Review Required",
+      "original": "18"
+    },
+    "p4_c2_initial_wl_m3": {
+      "value": "I",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "I"
+    },
+    "p4_c2_initial_total_m3": {
+      "value": "[wk",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "[wk"
+    },
+    "total_hf_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p4_return_to_b": {
+      "value": "32",
+      "conf": 0.21038449760981906,
+      "status": "Review Required",
+      "original": "32"
+    },
+    "ttt_tat_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "ttt_tat_to": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "ttt_tat_min": {
+      "value": "62",
+      "conf": 0.9101525750548805,
+      "status": "Review Required",
+      "original": "62"
+    },
+    "top_temp": {
+      "value": "2+/1L",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "2+/1L"
+    },
+    "bottom_temp": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "avg_temp": {
+      "value": "L",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "L"
+    },
+    "h_factor": {
+      "value": "Jle",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "Jle"
+    },
+    "temp": {
+      "value": "KI",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "KI"
+    },
+    "p4_row_confidence": {
+      "value": "[62",
+      "conf": 0.98,
+      "status": "Auto-Corrected",
+      "original": "[67"
+    }
+  },
+  {
+    "batch_no": {
+      "value": 17,
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "17"
+    },
+    "digester": {
+      "value": "III",
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "III"
+    },
+    "row_no": {
+      "value": 17,
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "17"
+    },
+    "warm_wbl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "warm_total_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "warm_temp": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "hot_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "hot_to": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "hot_min": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "c1_wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "c1_wl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "c1_wl_bl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "c2_initial_wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "c2_initial_wl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "c2_initial_total_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "hf_temp": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p1_row_confidence": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_from": {
+      "value": "66",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "66"
+    },
+    "cool_to": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_min": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_chips_wt": {
+      "value": "21222144",
+      "conf": 0.3848159289009619,
+      "status": "Review Required",
+      "original": "21222144"
+    },
+    "cool_wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_wl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_total_m3": {
+      "value": "23",
+      "conf": 0.17619603331196446,
+      "status": "Review Required",
+      "original": "23"
+    },
+    "warm_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "warm_to": {
+      "value": "0-7",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "0-7"
+    },
+    "warm_min": {
+      "value": "2.5 2 224",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "2.5 2 224"
+    },
+    "warm_wl_pct": {
+      "value": "22/0",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "22/0"
+    },
+    "warm_wl_m3": {
+      "value": "2L42[2332",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "2L42[2332"
+    },
+    "p2_row_confidence": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "dis_temp": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "disp_from": {
+      "value": "144/22hz2]",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "144/22hz2]"
+    },
+    "disp_to": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "disp_min": {
+      "value": "42",
+      "conf": 0.6792958286872457,
+      "status": "Review Required",
+      "original": "42"
+    },
+    "return_to_c2": {
+      "value": "c0",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "c0"
+    },
+    "return_to_c1": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "return_to_b": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "total_volume": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "pump_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "pump_to": {
+      "value": "222",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "222"
+    },
+    "pump_min": {
+      "value": "hel",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "hel"
+    },
+    "k_no": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "wi_gpl": {
+      "value": "hizl",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "hizl"
+    },
+    "wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "total_cycle_time": {
+      "value": "3 2",
+      "conf": 0.955571174621582,
+      "status": "High Confidence",
+      "original": "3 2"
+    },
+    "p3_row_confidence": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p4_c2_initial_wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p4_c2_initial_wl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p4_c2_initial_total_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "total_hf_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p4_return_to_b": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "ttt_tat_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "ttt_tat_to": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "ttt_tat_min": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "top_temp": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "bottom_temp": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "avg_temp": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "h_factor": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "temp": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p4_row_confidence": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    }
+  },
+  {
+    "batch_no": {
+      "value": 18,
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "18"
+    },
+    "digester": {
+      "value": "I",
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "I"
+    },
+    "row_no": {
+      "value": 18,
+      "conf": 1.0,
+      "status": "High Confidence",
+      "original": "18"
+    },
+    "warm_wbl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "warm_total_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "warm_temp": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "hot_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "hot_to": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "hot_min": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "c1_wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "c1_wl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "c1_wl_bl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "c2_initial_wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "c2_initial_wl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "c2_initial_total_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "hf_temp": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p1_row_confidence": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_from": {
+      "value": "h",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "h"
+    },
+    "cool_to": {
+      "value": "U)",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "U)"
+    },
+    "cool_min": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_chips_wt": {
+      "value": "2142342 2 %",
+      "conf": 0.445736447378863,
+      "status": "Review Required",
+      "original": "2142342 2 %"
+    },
+    "cool_wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_wl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "cool_total_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "warm_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "warm_to": {
+      "value": "D.t",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "D.t"
+    },
+    "warm_min": {
+      "value": "2.83, 0LE4",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "2.83, 0LE4"
+    },
+    "warm_wl_pct": {
+      "value": "Ae/ 42",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "Ae/ 42"
+    },
+    "warm_wl_m3": {
+      "value": "23.42",
+      "conf": 0.5993735147927666,
+      "status": "Review Required",
+      "original": "23.42"
+    },
+    "p2_row_confidence": {
+      "value": "LDS",
+      "conf": 0.6470592579003178,
+      "status": "Review Required",
+      "original": "LDS"
+    },
+    "dis_temp": {
+      "value": "Veh l",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "Veh l"
+    },
+    "disp_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "disp_to": {
+      "value": "46h",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "46h"
+    },
+    "disp_min": {
+      "value": "38",
+      "conf": 0.7323539674734548,
+      "status": "Review Required",
+      "original": "38"
+    },
+    "return_to_c2": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "return_to_c1": {
+      "value": "2",
+      "conf": 0.42034473848531206,
+      "status": "Review Required",
+      "original": "2"
+    },
+    "return_to_b": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "total_volume": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "pump_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "pump_to": {
+      "value": "CF",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "CF"
+    },
+    "pump_min": {
+      "value": "1744.S",
+      "conf": 0.1,
+      "status": "Review Required",
+      "original": "1744.S"
+    },
+    "k_no": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "wi_gpl": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "total_cycle_time": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p3_row_confidence": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p4_c2_initial_wl_pct": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p4_c2_initial_wl_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p4_c2_initial_total_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "total_hf_m3": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p4_return_to_b": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "ttt_tat_from": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "ttt_tat_to": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "ttt_tat_min": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "top_temp": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "bottom_temp": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "avg_temp": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "h_factor": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "temp": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    },
+    "p4_row_confidence": {
+      "value": "",
+      "conf": 0.5,
+      "status": "Review Required",
+      "original": ""
+    }
+  }
+]
